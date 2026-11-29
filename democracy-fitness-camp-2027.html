@@ -3174,6 +3174,24 @@
   @media (max-width: 768px) { .seasons-section { padding: 4rem 1.2rem; } }
   @media (max-width: 540px) { .seasons-grid { grid-template-columns: minmax(0, 1fr); } }
 
+
+  /* ── FEE TABLES (2027) ── */
+  .fee-block { margin-bottom: 3rem; }
+  .fee-title { font-family: 'Noto Serif JP', serif; font-size: 1.3rem; font-weight: 700; color: var(--ink); margin-bottom: 0.3rem; }
+  .fee-sub { color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.2rem; }
+  .fee-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .fee-table { width: 100%; min-width: 640px; border-collapse: collapse; background: #fff; font-size: 0.95rem; }
+  .fee-table th, .fee-table td { border: 1px solid rgba(45,74,122,0.18); padding: 0.9rem 0.8rem; text-align: center; vertical-align: middle; line-height: 1.5; }
+  .fee-table thead th { background: var(--nordic); color: #fff; font-weight: 600; font-size: 0.85rem; }
+  .fee-table thead th small { font-weight: 400; opacity: 0.85; font-size: 0.72rem; }
+  .fee-table tbody th { background: rgba(45,74,122,0.06); font-weight: 700; text-align: left; white-space: nowrap; }
+  .fee-table td small { color: var(--text-secondary); font-size: 0.75rem; }
+  .fee-table .fee-total { font-weight: 700; font-size: 1.08rem; color: var(--accent); background: rgba(232,93,38,0.06); }
+  .fee-table .fee-day { font-weight: 600; color: var(--ink); }
+  .fee-notes { max-width: 820px; color: var(--text-secondary); font-size: 0.9rem; line-height: 1.9; }
+  .fee-notes p { margin-bottom: 0.8rem; }
+  @media (max-width: 768px) { .fee-table { font-size: 0.85rem; } .fee-table th, .fee-table td { padding: 0.7rem 0.5rem; } }
+
 </style>
 
 <!-- ===== AI・検索エンジン向け構造化データ（Event） ===== -->
@@ -3637,7 +3655,7 @@
     </div>
     <div class="hero-info-item">
       <div class="hero-info-label">Fee</div>
-      <div class="hero-info-value" id="heroFeeValue">近日公開<br><span style="opacity:0.6; font-size:0.78rem;">（プログラム参加費＋宿泊費）</span></div>
+      <div class="hero-info-value" id="heroFeeValue">約¥59,200〜<br><span style="opacity:0.6; font-size:0.78rem;">総額の目安（プログラム¥24,200〜＋宿泊¥35,000）</span></div>
     </div>
     <div class="hero-info-item">
       <div class="hero-info-label">Capacity</div>
@@ -3683,7 +3701,7 @@
         <div class="season-status">受付準備中 — 事前エントリー受付中</div>
       </div>
     </div>
-    <p class="seasons-note">参加費・お申込み方法は近日公開します。先に日程を押さえたい方は、下の「事前エントリー」からご連絡ください（この時点ではお支払いは発生しません）。</p>
+    <p class="seasons-note">参加費はプログラム参加費 ¥24,200〜42,900（税込・人数と早割で変動）＋宿泊費 ¥35,000（TAKIVIVAへ）です。お申込みフォームは準備中のため、先に日程を押さえたい方は「事前エントリー」からご連絡ください（この時点ではお支払いは発生しません）。</p>
     <a href="#register" class="seasons-cta">事前エントリーへ →</a>
   </div>
 </section>
@@ -4215,9 +4233,96 @@
   <div class="pricing-inner">
     <div class="section-label">FEE</div>
     <h2 class="section-heading">参加費</h2>
-    <p class="pricing-lead">2027年の参加費（プログラム参加費）は<strong>近日公開</strong>します。前回（2026年8月）と同様、<strong>宿泊費・食事代は別途</strong>、会場TAKIVIVAへ直接お支払いいただく形を予定しています。早割・ペア割などの割引も検討中です。</p>
-    <p class="pricing-lead" style="margin-top:1rem;"><strong>日帰り・外部宿泊で参加される方</strong>は、宿泊費の代わりに<strong>2日間の会場利用料として1名 ¥13,500（宿泊の半額）</strong>を会場TAKIVIVAへお支払いいただきます。<strong>お子様</strong>も同様に<strong>1名 ¥13,500（半額）</strong>です。いずれもプログラム参加費とは別です。</p>
-    <p class="pricing-lead" style="margin-top:1rem;">料金の公開前でも、日程の仮押さえ（事前エントリー）は受け付けています。公開後に正式なお申込みフォームをご案内し、その時点でご判断いただけます。</p>
+    <p class="pricing-lead">参加費は<strong>「プログラム参加費（当社へ）」＋「宿泊費 ¥35,000（会場TAKIVIVAへ直接）」</strong>の2つに分かれます。プログラム参加費は<strong>お申込み人数</strong>（単独／2人／3人以上）と<strong>早割</strong>（各回の早割締切まで）で決まり、人数が増えるほど、早くお申込みいただくほどお得になります。4人以上でお申込みの場合も3人割・3人早割と同じ単価です。</p>
+
+    <div class="fee-block">
+      <h3 class="fee-title">通常料金</h3>
+      <p class="fee-sub">各回の早割締切後のお申込み。</p>
+      <div class="fee-table-wrap">
+      <table class="fee-table">
+        <thead>
+          <tr>
+            <th>お申込み人数</th>
+            <th>プログラム参加費<br><small>（税込・当社へ）</small></th>
+            <th>宿泊費<br><small>（1泊・食事込み／TAKIVIVAへ）</small></th>
+            <th>合計の目安<br><small>（宿泊する方）</small></th>
+            <th>合計の目安<br><small>（日帰り・外部宿泊・お子様：会場利用料 ¥13,500）</small></th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <th scope="row">単独</th>
+          <td>¥42,900<br><small>税抜 ¥39,000</small></td>
+          <td>¥35,000</td>
+          <td class="fee-total">¥77,900</td>
+          <td class="fee-day">¥56,400</td>
+        </tr>
+        <tr>
+          <th scope="row">2人（ペア割）</th>
+          <td>¥37,400<br><small>税抜 ¥34,000</small></td>
+          <td>¥35,000</td>
+          <td class="fee-total">¥72,400</td>
+          <td class="fee-day">¥50,900</td>
+        </tr>
+        <tr>
+          <th scope="row">3人以上（3人割）</th>
+          <td>¥31,900<br><small>税抜 ¥29,000</small></td>
+          <td>¥35,000</td>
+          <td class="fee-total">¥66,900</td>
+          <td class="fee-day">¥45,400</td>
+        </tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+
+    <div class="fee-block">
+      <h3 class="fee-title">早割料金</h3>
+      <p class="fee-sub">各回の早割締切までのお申込み。締切日は各回の申込開始時にご案内します。</p>
+      <div class="fee-table-wrap">
+      <table class="fee-table">
+        <thead>
+          <tr>
+            <th>お申込み人数</th>
+            <th>プログラム参加費<br><small>（税込・当社へ）</small></th>
+            <th>宿泊費<br><small>（1泊・食事込み／TAKIVIVAへ）</small></th>
+            <th>合計の目安<br><small>（宿泊する方）</small></th>
+            <th>合計の目安<br><small>（日帰り・外部宿泊・お子様：会場利用料 ¥13,500）</small></th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <th scope="row">単独</th>
+          <td>¥35,200<br><small>税抜 ¥32,000</small></td>
+          <td>¥35,000</td>
+          <td class="fee-total">¥70,200</td>
+          <td class="fee-day">¥48,700</td>
+        </tr>
+        <tr>
+          <th scope="row">2人（ペア早割）</th>
+          <td>¥29,700<br><small>税抜 ¥27,000</small></td>
+          <td>¥35,000</td>
+          <td class="fee-total">¥64,700</td>
+          <td class="fee-day">¥43,200</td>
+        </tr>
+        <tr>
+          <th scope="row">3人以上（3人早割）</th>
+          <td>¥24,200<br><small>税抜 ¥22,000</small></td>
+          <td>¥35,000</td>
+          <td class="fee-total">¥59,200</td>
+          <td class="fee-day">¥37,700</td>
+        </tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+
+    <div class="fee-notes">
+      <p><strong>宿泊費について</strong>：1泊・食事込みで1名 ¥35,000。当日、参加者から会場TAKIVIVAへ直接お支払いください（当社は宿泊費の集金を行いません）。</p>
+      <p><strong>日帰り・外部宿泊の方</strong>：宿泊費の代わりに、2日間の会場利用料として1名 ¥13,500（宿泊の半額）を会場TAKIVIVAへお支払いいただきます。<strong>お子様</strong>も同様に1名 ¥13,500（半額）です。</p>
+      <p><strong>2人・3人以上の割引</strong>：同時にお申込みいただいた場合に適用します。同じ職場の同僚、ご夫婦、ご家族、友人、地域活動の仲間など、組み合わせは自由です。</p>
+      <p>お申込みフォームは準備中です。先に日程を押さえたい方は、下の「事前エントリー」からご連絡ください（この時点ではお支払いは発生しません）。</p>
+    </div>
   </div>
 </section>
 
@@ -4226,7 +4331,7 @@
   <div class="register-label">PRE-ENTRY</div>
   <h2 class="register-heading">事前エントリー</h2>
   <p class="register-sub" id="registerSub">
-    参加費と正式なお申込みフォームは近日公開します。<br>
+    正式なお申込みフォームは準備中です（参加費は上の表のとおりです）。<br>
     先に日程を押さえたい方は、希望のシーズンを添えてメールでお知らせください（この時点ではお支払いは発生しません）。
   </p>
 
@@ -4254,7 +4359,7 @@
   </a>
   <p class="register-note">
     メールには「希望のシーズン（冬／春／夏／秋）・お名前・人数（日帰り／外部宿泊／お子様連れの場合はその旨も）」をご記入ください。<br>
-    参加費と申込フォームが公開され次第、エントリーいただいた方から順にご案内します。<br>
+    申込フォームが公開され次第、エントリーいただいた方から順にご案内します。<br>
     ご質問は <a href="mailto:y.morimoto@kizukikumitate.com" style="color: white; text-decoration: underline;">y.morimoto@kizukikumitate.com</a> までお気軽にどうぞ。
   </p>
 </section>
@@ -4303,7 +4408,7 @@
         <div class="faq-answer">
           <div class="faq-answer-inner">
             <span class="faq-a-label">A</span>
-            <p>はい。同じ職場の同僚、ご夫婦、ご家族、友人、地域活動の仲間など、組み合わせは自由です。2027年の割引額は参加費の公開時にあわせてご案内します。事前エントリーの段階でも、ペアで参加予定の方はメールにその旨をお書き添えください。</p>
+            <p>はい。同じ職場の同僚、ご夫婦、ご家族、友人、地域活動の仲間など、組み合わせは自由です。2人同時のお申込みで税抜5,000円オフ（早割と合わせると税抜12,000円オフ）、3人以上なら税抜10,000円オフ（早割と合わせると税抜17,000円オフ）です。事前エントリーの段階でも、複数名で参加予定の方はメールにその旨をお書き添えください。</p>
           </div>
         </div>
       </div>
@@ -4630,7 +4735,7 @@
       </tr>
       <tr>
         <th>参加費</th>
-        <td>近日公開（プログラム参加費は当社へ事前振込。宿泊費・食事代は別途、会場TAKIVIVAへ直接お支払いいただきます。日帰り・外部宿泊の方は宿泊費の代わりに2日間の会場利用料 1名13,500円（宿泊の半額）、お子様も同様に1名13,500円（半額）を会場TAKIVIVAへお支払いいただきます）</td>
+        <td>【プログラム参加費（税込）】通常：単独 42,900円／2人 37,400円／3人以上 31,900円。早割：単独 35,200円／2人 29,700円／3人以上 24,200円（各回の早割締切まで）。当社へ事前振込。<br>【宿泊費】上記とは別に、宿泊（1泊・食事込み）1名 35,000円を会場TAKIVIVAへ当日直接お支払いいただきます（当社は宿泊費の集金を行いません）。日帰り・外部宿泊の方は宿泊費の代わりに2日間の会場利用料 1名 13,500円（宿泊の半額）、お子様も同様に1名 13,500円（半額）です。</td>
       </tr>
       <tr>
         <th>支払方法</th>
@@ -4663,7 +4768,7 @@
 <div class="sticky-cta" id="stickyCta" aria-hidden="true">
   <div class="sticky-cta-text">
     <strong>北軽井沢合宿2027</strong>
-    <span id="stickyCtaLine">2027年・季節ごとに年4回（次回 冬 1/9–10）</span>
+    <span id="stickyCtaLine">¥24,200〜＋宿泊¥35,000・年4回（次回 冬 1/9–10）</span>
   </div>
   <a href="#register" class="sticky-cta-btn" id="stickyCtaBtn">事前エントリー →</a>
 </div>
