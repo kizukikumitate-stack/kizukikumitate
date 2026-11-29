@@ -356,6 +356,75 @@
   .combo-flow-icon { flex-shrink: 0; font-size: 1rem; }
 
   /* ===== SCENES ===== */
+  /* ===== PROGRAM（抽象から具体へ・時間別） ===== */
+  .program-bg { background: var(--yellow-light); }
+  .program-bg .section-label { color: var(--lsp-red); }
+  .program-bg p, .program-bg h3, .program-bg h4, .program-bg li, .program-bg dt, .program-bg dd {
+    word-break: auto-phrase; line-break: strict; overflow-wrap: anywhere; hanging-punctuation: allow-end;
+  }
+  .sp-only { display: none; }
+  .program-lead { font-size: 1rem; line-height: 2.1; color: var(--mid-gray); max-width: 760px; }
+  .program-sub {
+    font-family: 'Shippori Mincho', serif; font-size: 1.2rem; font-weight: 800;
+    color: var(--charcoal); margin: 3.5rem 0 1.2rem;
+  }
+  .plan-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; margin-top: 2.5rem; }
+  .plan-card {
+    background: white; border-radius: 10px; padding: 1.8rem 1.5rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-top: 5px solid var(--yellow);
+  }
+  .plan-card.plan-1day { border-top-color: var(--blue); }
+  .plan-card.plan-2day { border-top-color: var(--lsp-red); }
+  .plan-time { font-family: 'Shippori Mincho', serif; font-size: 1.7rem; font-weight: 800; color: var(--charcoal); line-height: 1.2; }
+  .plan-catch { font-size: 0.88rem; font-weight: 700; color: var(--mid-gray); margin: 0.5rem 0 1.2rem; line-height: 1.6; }
+  .plan-steps { list-style: none; }
+  .plan-steps li {
+    display: flex; align-items: center; gap: 0.6rem;
+    font-size: 0.86rem; line-height: 1.5; padding: 0.5rem 0;
+    border-top: 1px solid var(--light-border); color: var(--charcoal); font-weight: 700;
+  }
+  .plan-steps li::before {
+    content: ""; flex: 0 0 auto; width: 0.8rem; height: 0.8rem; border-radius: 2px; background: var(--green);
+  }
+  .plan-steps li.off { color: #a9b4be; font-weight: 400; }
+  .plan-steps li.off::before { background: transparent; border: 1.5px solid #c5ced6; }
+  .step-list { list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.8rem; }
+  .step-list li {
+    display: grid; grid-template-columns: 2.4rem minmax(0, 1fr); gap: 1rem; align-items: start;
+    background: white; border-radius: 10px; padding: 1.2rem 1.4rem;
+  }
+  .step-num {
+    font-family: 'Jost', sans-serif; font-size: 1.5rem; font-weight: 600; color: var(--lsp-red); line-height: 1.2;
+  }
+  .step-list h4 { font-family: 'Shippori Mincho', serif; font-size: 1rem; font-weight: 700; color: var(--charcoal); margin-bottom: 0.3rem; }
+  .step-list p { font-size: 0.86rem; line-height: 1.8; color: var(--mid-gray); }
+  .target-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
+  .target-card { background: white; border-radius: 10px; padding: 1.6rem 1.4rem; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+  .target-who { font-family: 'Jost', 'Noto Sans JP', sans-serif; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; color: var(--blue); margin-bottom: 0.5rem; }
+  .target-card h4 { font-family: 'Shippori Mincho', serif; font-size: 1rem; font-weight: 700; line-height: 1.6; color: var(--charcoal); margin-bottom: 0.5rem; }
+  .target-card p { font-size: 0.84rem; line-height: 1.8; color: var(--mid-gray); }
+  .program-facts { background: white; border-radius: 10px; padding: 0.6rem 1.6rem; }
+  .program-facts > div {
+    display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1rem;
+    padding: 1rem 0; border-top: 1px solid var(--light-border);
+  }
+  .program-facts > div:first-child { border-top: none; }
+  .program-facts dt { font-size: 0.86rem; font-weight: 700; color: var(--mid-gray); }
+  .program-facts dd { font-size: 0.95rem; line-height: 1.8; color: var(--charcoal); }
+  .program-facts dd strong { font-family: 'Shippori Mincho', serif; font-size: 1.15rem; font-weight: 800; }
+  .case-card {
+    background: white; border-radius: 10px; padding: 1.5rem 1.6rem; border-left: 5px solid var(--yellow);
+  }
+  .case-tag { font-size: 0.78rem; font-weight: 700; color: var(--mid-gray); margin-bottom: 0.4rem; }
+  .case-card p.case-body { font-size: 0.95rem; line-height: 1.8; color: var(--charcoal); font-weight: 700; }
+  @media (max-width: 768px) {
+    .sp-only { display: inline; }
+    .plan-grid, .target-grid { grid-template-columns: minmax(0, 1fr); }
+    .program-sub { margin-top: 2.8rem; }
+    .program-facts { padding: 0.4rem 1.2rem; }
+    .program-facts > div { grid-template-columns: 4rem minmax(0, 1fr); }
+  }
+
   .scenes-bg { background: var(--gray-light); }
   .scenes-bg .section-label { color: var(--lsp-red); }
   .scenes-grid {
@@ -981,6 +1050,95 @@
   </div>
 </section>
 
+<!-- ===== PROGRAM ===== -->
+<section class="program-bg" id="program">
+  <div class="section-wrap wide">
+    <div class="fade-up">
+      <div class="section-label">Program</div>
+      <h2 class="section-h2">抽象から具体へ。<br>時間とともに<br class="sp-only">できることが増えます。</h2>
+      <p class="program-lead">ビジョンのように抽象度が高く正解のないテーマから始めて、戦略や目標という具体まで手を動かしながら一続きで落とし込みます。半日から2日間まで、かけられる時間に合わせて設計します。</p>
+    </div>
+
+    <div class="plan-grid fade-up">
+      <div class="plan-card plan-half">
+        <div class="plan-time">半日</div>
+        <p class="plan-catch">ありたい姿を形にする</p>
+        <ul class="plan-steps">
+          <li>ビジョンの探究</li>
+          <li class="off">現状の把握</li>
+          <li class="off">未来のシナリオ・リスク・機会の探究</li>
+          <li class="off">戦略立案</li>
+          <li class="off">目標設定</li>
+        </ul>
+      </div>
+      <div class="plan-card plan-1day">
+        <div class="plan-time">1日</div>
+        <p class="plan-catch">現在地と未来を見渡す</p>
+        <ul class="plan-steps">
+          <li>ビジョンの探究</li>
+          <li>現状の把握</li>
+          <li>未来のシナリオ・リスク・機会の探究</li>
+          <li class="off">戦略立案</li>
+          <li class="off">目標設定</li>
+        </ul>
+      </div>
+      <div class="plan-card plan-2day">
+        <div class="plan-time">2日間</div>
+        <p class="plan-catch">戦略と目標まで落とし込む</p>
+        <ul class="plan-steps">
+          <li>ビジョンの探究</li>
+          <li>現状の把握</li>
+          <li>未来のシナリオ・リスク・機会の探究</li>
+          <li>戦略立案</li>
+          <li>目標設定</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="program-sub fade-up">5つのステップ</h3>
+    <ol class="step-list fade-up">
+      <li><span class="step-num">1</span><div><h4>ビジョンの探究</h4><p>一人ひとりがありたい姿を形にして語り、全員のモデルを一つにつなげます。</p></div></li>
+      <li><span class="step-num">2</span><div><h4>現状の把握</h4><p>今の組織やチームの姿を形にして、ありたい姿との差を全員で見ます。</p></div></li>
+      <li><span class="step-num">3</span><div><h4>未来のシナリオ・リスク・機会の探究</h4><p>これから起こりうる出来事をモデルに当てはめ、備えるべきことと生かせる機会を探ります。</p></div></li>
+      <li><span class="step-num">4</span><div><h4>戦略立案</h4><p>何を優先し何を手放すのか、判断のよりどころを言葉にします。</p></div></li>
+      <li><span class="step-num">5</span><div><h4>目標設定</h4><p>チームと個人の目標に落とし込み、明日からの行動を決めます。</p></div></li>
+    </ol>
+
+    <h3 class="program-sub fade-up">こんな方々と</h3>
+    <div class="target-grid fade-up">
+      <div class="target-card">
+        <div class="target-who">経営層</div>
+        <h4>ビジョン探究と戦略立案</h4>
+        <p>役員それぞれの描く未来を一つのモデルにまとめ、戦略の優先順位まで話し合います。</p>
+      </div>
+      <div class="target-card">
+        <div class="target-who">事業部</div>
+        <h4>ビジョン探究とチームビルディング</h4>
+        <p>事業部の目指す姿を自分たちの言葉でつくり、互いの想いと強みを知る場にします。</p>
+      </div>
+      <div class="target-card">
+        <div class="target-who">管理職</div>
+        <h4>作りたい未来とチームの探究、目標設定</h4>
+        <p>自分が作りたい未来とチームの姿を形にして、メンバーに語れる目標にします。</p>
+      </div>
+    </div>
+
+    <h3 class="program-sub fade-up">実施の目安</h3>
+    <dl class="program-facts fade-up">
+      <div><dt>時間</dt><dd>半日〜2日間</dd></div>
+      <div><dt>人数</dt><dd>5〜25名ほど。それより多い場合は複数人体制で取り組みます。</dd></div>
+      <div><dt>料金</dt><dd><strong>30万円から</strong>（内容によって要相談）</dd></div>
+    </dl>
+
+    <h3 class="program-sub fade-up">実施例</h3>
+    <div class="case-card fade-up">
+      <div class="case-tag">AI系スタートアップ</div>
+      <p class="case-body">事業部単位のチームでビジョンを探究しました。</p>
+    </div>
+  </div>
+</section>
+
+
 <!-- ===== TRACK RECORD ===== -->
 <section class="record-bg">
   <div class="section-wrap wide">
@@ -1092,6 +1250,7 @@
     </div>
   </div>
 </section>
+
 
 <!-- ===== SCENES ===== -->
 <section class="scenes-bg">
