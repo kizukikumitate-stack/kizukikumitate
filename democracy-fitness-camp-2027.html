@@ -1753,6 +1753,9 @@
     font-size: 1rem;
   }
 
+  .register-deadline-item { display: flex; flex-direction: column; gap: 0.5rem; min-width: 220px; }
+  .register-season-btn { display: inline-block; margin-top: 0.3rem; background: #fff; color: var(--accent); padding: 0.6rem 0.9rem; font-size: 0.88rem; font-weight: 700; text-decoration: none; text-align: center; }
+  .register-season-btn:hover { background: #ffe9df; }
   .register-btn {
     display: inline-flex;
     align-items: center;
@@ -3167,6 +3170,8 @@
   .season-date { font-family: 'Noto Serif JP', serif; font-weight: 700; font-size: 1.02rem; color: var(--ink); line-height: 1.5; word-break: keep-all; overflow-wrap: break-word; }
   .season-desc { color: var(--text-secondary); font-size: 0.86rem; line-height: 1.8; flex: 1; }
   .season-status { font-size: 0.78rem; color: var(--nordic); border: 1px solid rgba(45,74,122,0.3); padding: 0.35rem 0.6rem; display: inline-block; align-self: flex-start; }
+  .season-apply { display: inline-block; margin-top: 0.4rem; background: var(--accent); color: #fff; padding: 0.7rem 1rem; font-size: 0.88rem; font-weight: 700; text-decoration: none; letter-spacing: 0.04em; align-self: stretch; text-align: center; }
+  .season-apply:hover { background: #c94c1c; }
   .seasons-note { margin-top: 2rem; color: var(--text-secondary); font-size: 0.88rem; line-height: 1.8; max-width: 720px; }
   .seasons-cta { display: inline-block; margin-top: 1.2rem; background: var(--accent); color: #fff; padding: 0.9rem 1.8rem; font-weight: 700; text-decoration: none; letter-spacing: 0.05em; }
   .seasons-cta:hover { background: #c94c1c; }
@@ -3677,32 +3682,32 @@
         <div class="season-en">WINTER 2027</div>
         <div class="season-date">2027年1月9日（土）・<span style="white-space:nowrap">10日（日）</span></div>
         <p class="season-desc">雪の森と薪ストーブ。静かな季節に、じっくり自分の声を聴く2日間。</p>
-        <div class="season-status">受付準備中 — 事前エントリー受付中</div>
+        <a href="https://kizukikumitate.kit.com/c50b940c55" class="season-apply" target="_blank" rel="noopener">冬の回に申し込む →</a>
       </div>
       <div class="season-card">
         <div class="season-kanji">春</div>
         <div class="season-en">SPRING 2027</div>
         <div class="season-date">2027年5月8日（土）・<span style="white-space:nowrap">9日（日）</span></div>
         <p class="season-desc">芽吹きの季節。新しい役割・新しいチームで動き出す前の土台づくりに。</p>
-        <div class="season-status">受付準備中 — 事前エントリー受付中</div>
+        <a href="https://kizukikumitate.kit.com/4da5365e78" class="season-apply" target="_blank" rel="noopener">春の回に申し込む →</a>
       </div>
       <div class="season-card">
         <div class="season-kanji">夏</div>
         <div class="season-en">SUMMER 2027</div>
         <div class="season-date">2027年8月21日（土）・<span style="white-space:nowrap">22日（日）</span></div>
         <p class="season-desc">高原の涼しい夏。屋外のワークと焚き火を一番楽しめる季節。</p>
-        <div class="season-status">受付準備中 — 事前エントリー受付中</div>
+        <a href="https://kizukikumitate.kit.com/2b00957fd6" class="season-apply" target="_blank" rel="noopener">夏の回に申し込む →</a>
       </div>
       <div class="season-card">
         <div class="season-kanji">秋</div>
         <div class="season-en">AUTUMN 2027</div>
         <div class="season-date">2027年11月6日（土）・<span style="white-space:nowrap">7日（日）</span></div>
         <p class="season-desc">紅葉の北軽井沢。1年をふりかえり、次の一歩を言葉にする2日間。</p>
-        <div class="season-status">受付準備中 — 事前エントリー受付中</div>
+        <a href="https://kizukikumitate.kit.com/3738c1da5c" class="season-apply" target="_blank" rel="noopener">秋の回に申し込む →</a>
       </div>
     </div>
-    <p class="seasons-note">参加費はプログラム参加費 ¥24,200〜42,900（税込・人数と早割で変動）＋宿泊費 ¥35,000（TAKIVIVAへ）です。お申込みフォームは準備中のため、先に日程を押さえたい方は「事前エントリー」からご連絡ください（この時点ではお支払いは発生しません）。</p>
-    <a href="#register" class="seasons-cta">事前エントリーへ →</a>
+    <p class="seasons-note">参加費はプログラム参加費 ¥24,200〜42,900（税込・人数と早割で変動）＋宿泊費 ¥35,000（TAKIVIVAへ）です。お申込みは各回のボタンから（回ごとに別のフォームです）。送信後、確認メールと、数日以内にお振込先のご案内をお送りします。</p>
+    <a href="#register" class="seasons-cta">お申込みの流れを見る →</a>
   </div>
 </section>
 
@@ -4354,45 +4359,83 @@
       <p><strong>学生の方</strong>：大学生はプログラム参加費が半額、高校生以下はプログラム参加費が無料（宿泊費または会場利用料 ¥13,500 のみ）です。</p>
       <p><strong>お子さんの参加について</strong>：テーマによって一部難しい部分もありますが、小学校高学年以上であれば参加可能です。親子でのご参加も大歓迎です。</p>
       <p><strong>ご夫婦でのご参加も歓迎します</strong>：ご夫婦は2人（ペア割・ペア早割）の対象です。なお、人数割（2人・3人以上）はお子さんには適用されません（お子さんはプログラム参加費が無料のため）。親子でご参加の場合、大人の人数で区分が決まります。</p>
-      <p>お申込みフォームは準備中です。先に日程を押さえたい方は、下の「事前エントリー」からご連絡ください（この時点ではお支払いは発生しません）。</p>
+      <p>お申込みは各回の申込フォームから。人数区分・学生・宿泊／日帰りの確認は、送信後にこちらからお送りするメールで行います。</p>
     </div>
   </div>
 </section>
 
 <!-- ── REGISTER ── -->
 <section id="register" class="register-section">
-  <div class="register-label">PRE-ENTRY</div>
-  <h2 class="register-heading">事前エントリー</h2>
+  <div class="register-label">APPLY NOW</div>
+  <h2 class="register-heading">お申込み</h2>
   <p class="register-sub" id="registerSub">
-    正式なお申込みフォームは準備中です（参加費は上の表のとおりです）。<br>
-    先に日程を押さえたい方は、希望のシーズンを添えてメールでお知らせください（この時点ではお支払いは発生しません）。
+    回ごとに申込フォームが分かれています。参加したい回のボタンからお申込みください。<br>
+    定員に達し次第、受付を締め切ります。お早めにどうぞ。
   </p>
 
   <div class="register-deadlines">
     <div class="register-deadline-item">
       <div class="register-deadline-label">冬</div>
       <div class="register-deadline-value">2027年1月9日（土）・10日（日）</div>
+      <a href="https://kizukikumitate.kit.com/c50b940c55" class="register-season-btn" target="_blank" rel="noopener">冬の回に申し込む →</a>
     </div>
     <div class="register-deadline-item">
       <div class="register-deadline-label">春</div>
       <div class="register-deadline-value">2027年5月8日（土）・9日（日）</div>
+      <a href="https://kizukikumitate.kit.com/4da5365e78" class="register-season-btn" target="_blank" rel="noopener">春の回に申し込む →</a>
     </div>
     <div class="register-deadline-item">
       <div class="register-deadline-label">夏</div>
       <div class="register-deadline-value">2027年8月21日（土）・22日（日）</div>
+      <a href="https://kizukikumitate.kit.com/2b00957fd6" class="register-season-btn" target="_blank" rel="noopener">夏の回に申し込む →</a>
     </div>
     <div class="register-deadline-item">
       <div class="register-deadline-label">秋</div>
       <div class="register-deadline-value">2027年11月6日（土）・7日（日）</div>
+      <a href="https://kizukikumitate.kit.com/3738c1da5c" class="register-season-btn" target="_blank" rel="noopener">秋の回に申し込む →</a>
     </div>
   </div>
 
-  <a href="mailto:y.morimoto@kizukikumitate.com?subject=%E5%90%88%E5%AE%BF%E7%89%88%E3%83%87%E3%83%A2%E3%82%AF%E3%83%A9%E3%82%B7%E3%83%BC%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%8D%E3%82%B92027%20%E4%BA%8B%E5%89%8D%E3%82%A8%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC&body=%E5%B8%8C%E6%9C%9B%E3%81%AE%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3%EF%BC%88%E5%86%AC%2F%E6%98%A5%2F%E5%A4%8F%2F%E7%A7%8B%EF%BC%89%EF%BC%9A%0A%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E4%BA%BA%E6%95%B0%EF%BC%9A%0A" class="register-btn" id="apply-form-btn">
-    事前エントリーする（メール）→
-  </a>
+  <!-- お申込みの流れ 3ステップ -->
+  <div class="flow-steps-grid" aria-label="お申込みの流れ">
+    <div class="flow-step-card">
+      <div class="flow-step-num">1</div>
+      <div class="cool-icon on-accent">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 20h9"/>
+          <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4z"/>
+        </svg>
+      </div>
+      <div class="flow-step-title">フォームに入力・送信</div>
+      <div class="flow-step-desc">メールアドレスとお名前を入力して送信してください。所要 約1分。確認メールが自動で届きます。</div>
+    </div>
+    <div class="flow-step-card">
+      <div class="flow-step-num">2</div>
+      <div class="cool-icon on-accent">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="20" height="16" x="2" y="4" rx="2"/>
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+        </svg>
+      </div>
+      <div class="flow-step-title">参加区分の確認メール</div>
+      <div class="flow-step-desc">数日以内に、人数（単独／2人／3人以上）・学生・宿泊／日帰りの確認と、お振込先のご案内を別メールでお送りします。</div>
+    </div>
+    <div class="flow-step-card">
+      <div class="flow-step-num">3</div>
+      <div class="cool-icon on-accent">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="m9 12 2 2 4-4"/>
+        </svg>
+      </div>
+      <div class="flow-step-title">お振込み → 参加確定</div>
+      <div class="flow-step-desc">プログラム参加費のお振込み確認後に参加確定となります。宿泊費は当日、会場TAKIVIVAへ直接お支払いください。</div>
+    </div>
+  </div>
+
   <p class="register-note">
-    メールには「希望のシーズン（冬／春／夏／秋）・お名前・人数（日帰り／外部宿泊／お子様連れ／学生の場合はその旨も）」をご記入ください。<br>
-    申込フォームが公開され次第、エントリーいただいた方から順にご案内します。<br>
+    確認メールが届かない場合は、迷惑メールフォルダやGmailの「プロモーション」タブをご確認ください。<br>
+    ご夫婦・ご家族・グループでのお申込みは、代表の方がお申込みのうえ、確認メールへの返信で人数をお知らせいただいても構いません。<br>
     ご質問は <a href="mailto:y.morimoto@kizukikumitate.com" style="color: white; text-decoration: underline;">y.morimoto@kizukikumitate.com</a> までお気軽にどうぞ。
   </p>
 </section>
@@ -4441,7 +4484,7 @@
         <div class="faq-answer">
           <div class="faq-answer-inner">
             <span class="faq-a-label">A</span>
-            <p>はい。同じ職場の同僚、ご夫婦、ご家族、友人、地域活動の仲間など、組み合わせは自由です。ご夫婦でのご参加も歓迎で、ペア割の対象になります（人数割は大人の人数で数え、プログラム参加費が無料のお子さんには適用されません）。2人同時のお申込みで税抜5,000円オフ（早割と合わせると税抜12,000円オフ）、3人以上なら税抜10,000円オフ（早割と合わせると税抜17,000円オフ）です。事前エントリーの段階でも、複数名で参加予定の方はメールにその旨をお書き添えください。</p>
+            <p>はい。同じ職場の同僚、ご夫婦、ご家族、友人、地域活動の仲間など、組み合わせは自由です。ご夫婦でのご参加も歓迎で、ペア割の対象になります（人数割は大人の人数で数え、プログラム参加費が無料のお子さんには適用されません）。2人同時のお申込みで税抜5,000円オフ（早割と合わせると税抜12,000円オフ）、3人以上なら税抜10,000円オフ（早割と合わせると税抜17,000円オフ）です。複数名で参加予定の方は、お申込み後の確認メールで人数をお知らせください。</p>
           </div>
         </div>
       </div>
@@ -4553,7 +4596,7 @@
         <div class="faq-answer">
           <div class="faq-answer-inner">
             <span class="faq-a-label">A</span>
-            <p>はい、可能です。日帰り・外部宿泊の方は、宿泊費の代わりに2日間の会場利用料として1名 ¥13,500（宿泊の半額）を会場TAKIVIVAへお支払いいただきます。お子様も同様に1名 ¥13,500（半額）です。プログラムは2日間通しで進むため、両日ともご参加ください。お子さんは、テーマによって一部難しい部分もありますが、小学校高学年以上であれば参加可能です。親子でのご参加も大歓迎です。お子様連れの場合は、事前エントリーの際に人数と学年をお知らせください。</p>
+            <p>はい、可能です。日帰り・外部宿泊の方は、宿泊費の代わりに2日間の会場利用料として1名 ¥13,500（宿泊の半額）を会場TAKIVIVAへお支払いいただきます。お子様も同様に1名 ¥13,500（半額）です。プログラムは2日間通しで進むため、両日ともご参加ください。お子さんは、テーマによって一部難しい部分もありますが、小学校高学年以上であれば参加可能です。親子でのご参加も大歓迎です。お子様連れの場合は、お申込み後の確認メールで人数と学年をお知らせください。</p>
           </div>
         </div>
       </div>
@@ -4637,7 +4680,7 @@
         <div class="faq-answer">
           <div class="faq-answer-inner">
             <span class="faq-a-label">A</span>
-            <p>各回の申込締切までは全額返金、それ以降は会場・食材手配の進捗に応じてキャンセル料が発生する予定です（前回は開催14日前まで30%／7日前まで50%／前日・当日100%）。正式な条件は参加費の公開時にあわせてご案内します。事前エントリーの段階ではキャンセル料はかかりません。</p>
+            <p>各回の申込締切までは全額返金、それ以降は会場・食材手配の進捗に応じてキャンセル料が発生する予定です（前回は開催14日前まで30%／7日前まで50%／前日・当日100%）。正式な条件は参加費の公開時にあわせてご案内します。</p>
           </div>
         </div>
       </div>
@@ -4741,7 +4784,7 @@
         その第一歩を、一緒に踏み出しませんか。
       </p>
       <a href="#register" class="vision-cta">
-        事前エントリーする →
+        合宿に申し込む →
       </a>
       <p class="vision-cta-sub">
         まずは話を聞いてみたい方は <a href="mailto:y.morimoto@kizukikumitate.com">y.morimoto@kizukikumitate.com</a> までお気軽にどうぞ。
@@ -4817,7 +4860,7 @@
     <strong>北軽井沢合宿2027</strong>
     <span id="stickyCtaLine">¥24,200〜＋宿泊¥35,000・年4回（次回 冬 1/9–10）</span>
   </div>
-  <a href="#register" class="sticky-cta-btn" id="stickyCtaBtn">事前エントリー →</a>
+  <a href="#register" class="sticky-cta-btn" id="stickyCtaBtn">お申込み →</a>
 </div>
 
 <!-- Lightbox -->
