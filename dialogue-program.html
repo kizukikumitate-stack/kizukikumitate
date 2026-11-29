@@ -1120,6 +1120,23 @@ details[open] .faq-q::after { transform: rotate(45deg); }
 .faq-a { padding: 0 1.5rem 1.4rem 3.4rem; font-size: 0.92rem; line-height: 1.9; color: var(--text-secondary); word-break: keep-all; overflow-wrap: break-word; }
 
 /* おすすめ本 */
+.zukai-link-section { background: #fff; padding: 5rem 0; }
+.zukai-link-intro { max-width: 46rem; margin: 0 0 2rem; line-height: 1.9; word-break: auto-phrase; line-break: strict; hanging-punctuation: allow-end; }
+.zukai-link-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.zukai-link-card { display: flex; flex-direction: column; align-items: stretch; background: #fff; border: 1px solid rgba(60,52,137,0.18); border-radius: 12px; overflow: hidden; text-decoration: none; color: inherit; transition: transform .2s, box-shadow .2s; }
+.zukai-link-card:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(38,33,92,0.14); }
+.zukai-link-card img { width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; display: block; }
+.zukai-link-body { padding: 1.2rem 1.4rem 1.5rem; }
+.zukai-link-num { font-size: .8rem; font-weight: 700; letter-spacing: .08em; color: #3C3489; margin: 0 0 .4rem; }
+.zukai-link-title { font-size: 1.15rem; font-weight: 700; line-height: 1.55; margin: 0 0 .6rem; color: #26215C; word-break: auto-phrase; line-break: strict; text-wrap: balance; hanging-punctuation: allow-end; }
+.zukai-link-desc { font-size: .92rem; line-height: 1.8; margin: 0 0 .8rem; word-break: auto-phrase; line-break: strict; hanging-punctuation: allow-end; }
+.zukai-link-more { font-size: .9rem; font-weight: 700; color: #1a5fad; }
+.zukai-link-all { margin: 1.8rem 0 0; font-size: .95rem; }
+.zukai-link-all a { color: #1a5fad; font-weight: 700; }
+@media (max-width: 768px) {
+  .zukai-link-section { padding: 3.5rem 0; }
+  .zukai-link-grid { grid-template-columns: minmax(0, 1fr); }
+}
 .books-section { background: var(--bg); padding: 5rem 0; }
 .books-intro { font-size: 0.95rem; line-height: 1.95; color: var(--text-secondary); max-width: 760px; margin-bottom: 2.5rem; word-break: keep-all; overflow-wrap: break-word; }
 .books-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.4rem; }
@@ -2514,6 +2531,38 @@ footer { background: #26215C; border-top: 3px solid #3C3489; padding: 3rem 6rem;
         <div class="faq-a">いきなり年間プログラム導入が難しい場合、3つの段階的な選択肢があります。①月例の<a href="./dialogue-program-trial.html">体験会</a>に参加していただく（個人単位・低コスト）、②特定のチーム・部署で小規模パイロット導入（数十人規模・期間半年など）、③Year 1のみのお試し導入（1年実施後に2年目以降を判断）。組織状況やご予算に応じて最適な始め方をご提案します。導入相談は無料ですのでお気軽にお問い合わせください。</div>
       </details>
     </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 図解シリーズへの導線（対話力を図解で読む） -->
+<section class="zukai-link-section">
+  <div class="container">
+    <p class="label">Illustrated Guides</p>
+    <h2 class="section-title">対話力を図解で読む</h2>
+    <p class="zukai-link-intro">対話力向上研修の前提になる考え方を図解ページにまとめています。研修を検討する前の読み物としても、社内で共有する資料としてもお使いください。</p>
+    <div class="zukai-link-grid">
+      <a class="zukai-link-card" href="./taiwa-towa.html">
+        <img src="taiwa-towa-ogp.png" alt="図解で見る 対話とは何であって、何でないのか" width="1200" height="630" loading="lazy">
+        <div class="zukai-link-body">
+          <p class="zukai-link-num">図解シリーズ 4</p>
+          <h3 class="zukai-link-title">対話とは何であって、何でないのか</h3>
+          <p class="zukai-link-desc">対話は討論でも雑談でも説得でもありません。言葉の成り立ち、6つの動き、3つの難所と工夫を図解で整理しています。</p>
+          <span class="zukai-link-more">図解を読む →</span>
+        </div>
+      </a>
+      <a class="zukai-link-card" href="./tou-chikara.html">
+        <img src="tou-chikara-ogp.png" alt="図解で見る 問う力とは何か" width="1200" height="630" loading="lazy">
+        <div class="zukai-link-body">
+          <p class="zukai-link-num">図解シリーズ 6</p>
+          <h3 class="zukai-link-title">問う力とは何か</h3>
+          <p class="zukai-link-desc">対話を深めるのは問いです。疑問が生まれる2つの条件、頭で考える問いと身体から浮かぶ問いの違いを図解で整理しています。</p>
+          <span class="zukai-link-more">図解を読む →</span>
+        </div>
+      </a>
+    </div>
+    <p class="zukai-link-all"><a href="./zukai-series.html">図解シリーズの一覧を見る →</a></p>
   </div>
 </section>
 
