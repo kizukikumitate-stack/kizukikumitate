@@ -1538,6 +1538,21 @@
         "taiwa-towa",
         "minshushugi-kyoiku-roadmap"
       ]
+    },
+    {
+      "id": "democracy-towa",
+      "path": "democracy-towa.html",
+      "title": "図解で見る デモクラシーとは何であって何でないか",
+      "tag": "世界の知恵",
+      "desc": "制度だけの話ではなく毎日の営み。語源と8つの対、組織の一週間で整理します。",
+      "theme": "paper",
+      "category": "chie",
+      "added": "2026-12-02",
+      "band": true,
+      "next": [
+        "taiwa-towa",
+        "democracy-fitness"
+      ]
     }
   ]
 }
