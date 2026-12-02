@@ -998,8 +998,8 @@ footer{background:#26215C;border-top:3px solid #3C3489;padding:3rem 6rem;display
 <p>このページで扱った力を、実際に声を出し体を動かして鍛える場を開いています。</p>
 <div class="g3">
 <div class="card"><a class="ph" href="democracy-fitness.html"><img src="df-jp-2.jpg" alt="デモクラシーフィットネスを進行するトレーナー" width="1000" height="669" loading="lazy"></a><span class="k">プログラムを知る</span><h3 class="seg"><span>デモクラシー</span><span>フィットネスとは</span></h3><p>対話、合意形成、意思決定を支える10の筋肉を鍛える体験型プログラムです。</p><p><a class="go" href="democracy-fitness.html">くわしく見る</a></p></div>
-<div class="card"><a class="ph" href="democracy-fitness-event-1223.html"><img src="df-jp-5.jpg" alt="ワークショップで笑顔で対話する参加者" width="1000" height="669" loading="lazy"></a><span class="k">2時間で試す</span><h3 class="seg"><span>東京の体験会</span></h3><p>平日の夜に2時間で体験できます。参加費は1,100円です。次回は2026年12月と2027年1月に開きます。</p><p><a class="go" href="democracy-fitness-event-1223.html">12月23日（水）代々木</a></p><p><a class="go" href="democracy-fitness-event-0120.html">1月20日（水）松陰神社前</a></p></div>
-<div class="card"><a class="ph" href="democracy-fitness-camp-2027.html"><img src="df-tv-fire-main.jpg" alt="北軽井沢TAKIVIVAの焚き火" width="1400" height="1050" loading="lazy"></a><span class="k">1泊2日でじっくり</span><h3 class="seg"><span>北軽井沢の合宿</span></h3><p>2027年は季節ごとに年4回、北軽井沢のTAKIVIVAで開きます。冬は1月9日・10日です。</p><p><a class="go" href="democracy-fitness-camp-2027.html">合宿2027の日程を見る</a></p></div>
+<div class="card"><a class="ph" id="dtEvPh" href="democracy-fitness.html"><img src="df-taiken-1.jpg" style="object-position: 50% 80%" alt="体験会で立って対話する参加者" width="1200" height="900" loading="lazy"></a><span class="k">2時間で試す</span><h3 class="seg"><span>今後の体験会</span></h3><p>2時間で体験できます。開催が決まった回を下に並べています。</p><div id="dtEv" style="display: flex; flex-direction: column; align-items: flex-start; gap: 12px"><a class="go" data-event-end="2026-12-23T20:30" href="democracy-fitness-event-1223.html">12月23日（水）代々木</a><a class="go" data-event-end="2027-01-20T21:00" href="democracy-fitness-event-0120.html">1月20日（水）松陰神社前</a></div></div>
+<div class="card"><a class="ph" href="democracy-fitness-camp-2027.html"><img src="df-tv-kurumaza.jpg" style="object-position: 50% 75%" alt="TAKIVIVAで車座になって対話する合宿の参加者" width="1200" height="900" loading="lazy"></a><span class="k">1泊2日でじっくり</span><h3 class="seg"><span>北軽井沢の合宿</span></h3><p>2027年は季節ごとに年4回、北軽井沢のTAKIVIVAで開きます。</p><p><a class="go" href="democracy-fitness-camp-2027.html">合宿2027の日程を見る</a></p></div>
 </div>
 <p class="cap" style="color: #14191E">最新の開催予定は<a href="democracy-fitness.html">デモクラシーフィットネスのページ</a>にまとめています。</p>
 <p><a class="back" href="taiwa-towa.html">図解4　対話とは何であって、何でないのか</a>　／　<a class="back" href="zukai-series.html">図解シリーズの一覧へ</a>　／　<a class="back" href="index.html">トップページへ</a></p>
@@ -1062,6 +1062,53 @@ footer{background:#26215C;border-top:3px solid #3C3489;padding:3rem 6rem;display
 </ul></div></details>
 </div></section>
 </main>
+<script>
+/* 今後の体験会：イベント一覧（democracy-fitness.html）の予定カードから自動で並べる。
+   一覧側の形式（.event-card / data-event-end / data-region）が正。取得できないときは下書きのボタンを残し、終了した回だけ隠す。 */
+(function () {
+  var box = document.getElementById('dtEv');
+  if (!box) return;
+  var now = Date.now();
+  function ended(v) { var t = Date.parse(v + ':00+09:00'); return !isNaN(t) && t < now; }
+  function fallback() {
+    var left = 0;
+    box.querySelectorAll('a[data-event-end]').forEach(function (a) {
+      if (ended(a.getAttribute('data-event-end'))) { a.style.display = 'none'; } else { left++; }
+    });
+    if (!left) { box.innerHTML = '<a class="go" href="democracy-fitness.html">開催予定を見る</a>'; }
+  }
+  if (!window.fetch || !window.DOMParser) { fallback(); return; }
+  fetch('democracy-fitness.html', { cache: 'no-cache' }).then(function (r) {
+    if (!r.ok) throw new Error('status');
+    return r.text();
+  }).then(function (html) {
+    var doc = new DOMParser().parseFromString(html, 'text/html');
+    var items = [];
+    doc.querySelectorAll('.event-card[data-event-end]').forEach(function (c) {
+      var end = c.getAttribute('data-event-end');
+      var link = c.querySelector('a.event-card-btn');
+      var tag = (c.querySelector('.event-card-tag') || {}).textContent || '';
+      if (!link || ended(end) || tag.indexOf('体験') < 0) return;
+      var spans = c.querySelectorAll('.event-card-detail span');
+      var date = ((spans[0] || {}).textContent || '').match(/\d+月\d+日（.）/);
+      var place = ((spans[1] || {}).textContent || '').match(/（([^）]+)）\s*$/);
+      var where = place ? place[1] : (c.getAttribute('data-region') || '').replace('開催', '');
+      if (!date) return;
+      items.push({ end: end, href: link.getAttribute('href').replace(/^\.\//, ''), label: date[0] + where });
+    });
+    if (!items.length) { box.innerHTML = '<a class="go" href="democracy-fitness.html">開催予定を見る</a>'; return; }
+    items.sort(function (a, b) { return a.end < b.end ? -1 : 1; });
+    box.innerHTML = '';
+    items.slice(0, 4).forEach(function (it) {
+      var a = document.createElement('a');
+      a.className = 'go'; a.href = it.href; a.textContent = it.label;
+      box.appendChild(a);
+    });
+    var ph = document.getElementById('dtEvPh');
+    if (ph) ph.href = items[0].href;
+  }).catch(fallback);
+})();
+</script>
 
 <!-- KAIYU START -->
 <aside class="kaiyu" data-kaiyu-theme="paper" aria-label="次のおすすめページ">
