@@ -285,3 +285,10 @@ scoring:
     url: /gakko-kyoiku-hikaku.html
     tags: [日本の教育 海外 比較, 日本の学校 強み, 日本の教育 問題点, PISA 日本 順位, PIAAC 日本, 子どもの幸福度 日本, 教員 勤務時間 世界, 習い事 海外 比較, 主権者教育 海外, 金融教育 海外]
     service_bridge: デモクラシーフィットネス・対話力向上プログラム
+
+  - id: democracy-towa
+    name: 図解で見る デモクラシーとは何であって何でないか
+    type: article
+    url: /democracy-towa.html
+    tags: [デモクラシー とは, 民主主義 とは わかりやすく, デモクラシー 語源, 民主主義 多数決 違い, 妥協 本来の意味, 組織 民主的, 職場 意思決定, 合意形成 研修, 心理的安全性 会議, デモクラシーフィットネス]
+    service_bridge: デモクラシーフィットネス・対話力向上プログラム

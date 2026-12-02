@@ -349,6 +349,11 @@
             "desc": "図解シリーズ7。15歳の学力から大人の暮らしまでを国際調査で比べ、家庭と地域での補い方を考える"
           },
           {
+            "label": "図解8｜デモクラシーとは何であって何でないか",
+            "href": "democracy-towa.html",
+            "desc": "図解シリーズ8。語源、制度と営みの違い、8つの「ではない／である」、組織の一週間で整理する"
+          },
+          {
             "label": "おすすめTED集",
             "href": "ted-collection.html",
             "desc": "平和と民主主義とお金の流れを学ぶTEDトーク16本"
@@ -981,6 +986,10 @@
     },
     {
       "path": "gakko-kyoiku-hikaku.html",
+      "variant": "standard"
+    },
+    {
+      "path": "democracy-towa.html",
       "variant": "standard"
     }
   ],
