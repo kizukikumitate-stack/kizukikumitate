@@ -272,9 +272,15 @@
   </url>
   <url>
     <loc>https://kizukikumitate.com/democracy-fitness-camp-2027.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kizukikumitate.com/democracy-fitness-camp-2027-detail.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://kizukikumitate.com/democracy-fitness-event-0626-signup.html</loc>
