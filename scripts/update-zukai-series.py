@@ -94,6 +94,7 @@ PAIRS = {
     "tou-chikara.html": ["shikou", "lsp", "dialogue"],
     "gakko-kyoiku-hikaku.html": ["df", "pta", "dialogue"],
     "democracy-towa.html": ["dialogue", "od", "taiken"],
+    "shintai-chisei.html": ["lsp", "df", "taiken"],
 }
 VSTART, VEND = "<!-- ZUKAI-SVC START -->", "<!-- ZUKAI-SVC END -->"
 # 全セレクタを .zsv 配下に閉じ込め、色はリテラル（ページごとに var() の値が違うため）。
