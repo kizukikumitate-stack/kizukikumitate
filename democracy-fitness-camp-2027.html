@@ -159,7 +159,7 @@ a{color:inherit}
 .enter{height:260vh;position:relative}
 .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#a7d5d8;--p:0}
 .scene{position:absolute;inset:0;width:100%;height:100%;display:block}
-.ly{transform-origin:800px 610px;will-change:transform}
+.ly{transform-origin:800px 610px}
 .ly-mt{transform:scale(calc(1 + var(--p)*.06))}
 .ly-far{transform:scale(calc(1 + var(--p)*.14))}
 .ly-midfar{transform:scale(calc(1 + var(--p)*.28))}
@@ -177,8 +177,8 @@ a{color:inherit}
 .hint{position:absolute;left:50%;bottom:clamp(18px,4vh,40px);transform:translateX(-50%);font-weight:700;font-size:.92rem;color:#234a3b;background:rgba(255,250,235,.9);padding:.5em 1.3em;border-radius:999px;box-shadow:0 4px 0 rgba(35,74,59,.25);opacity:calc(1 - var(--p)*5);white-space:nowrap}
 .hint::after{content:"";display:inline-block;width:.5em;height:.5em;margin-left:.6em;border-right:3px solid var(--accent);border-bottom:3px solid var(--accent);transform:rotate(45deg) translateY(-3px);animation:nudge 1.6s ease-in-out infinite}
 @keyframes nudge{50%{transform:rotate(45deg) translate(3px,0)}}
-@keyframes flick{0%,100%{opacity:1}45%{opacity:.72}70%{opacity:.9}}
-@keyframes flame{0%,100%{transform:scale(1,1) rotate(-2deg)}50%{transform:scale(.9,1.12) rotate(3deg)}}
+@keyframes flick{0%,100%{opacity:1}50%{opacity:.9}}
+@keyframes flame{0%,100%{transform:scale(1,1) rotate(-1deg)}50%{transform:scale(.95,1.07) rotate(2deg)}}
 @keyframes drift{0%{transform:translate(0,0);opacity:0}15%{opacity:.9}100%{transform:translate(26px,-150px);opacity:0}}
 @keyframes nod{0%,62%,100%{transform:rotate(0)}72%,90%{transform:rotate(9deg)}}
 @keyframes hop{0%,82%,100%{transform:translateY(0)}88%{transform:translateY(-9px)}}
@@ -187,9 +187,9 @@ a{color:inherit}
 @keyframes flyby{0%{transform:translate(-80px,300px)}100%{transform:translate(1700px,150px)}}
 @keyframes flap{50%{transform:scaleY(.35)}}
 @keyframes puff{0%,100%{transform:translate(0,0)}50%{transform:translate(10px,-6px)}}
-.flicker{animation:flick 2.6s ease-in-out infinite}
-.flame{transform-box:fill-box;transform-origin:50% 100%;animation:flame .9s ease-in-out infinite}
-.flame.f2{animation-duration:.7s}
+.flicker{animation:flick 5s ease-in-out infinite}
+.flame{transform-box:fill-box;transform-origin:50% 100%;animation:flame 1.8s ease-in-out infinite}
+.flame.f2{animation-duration:1.4s}
 .mote{animation:drift 9s linear infinite}
 .deer-head{transform-box:fill-box;transform-origin:10% 90%;animation:nod 7s ease-in-out infinite}
 .fawn .deer-head{animation-delay:-3s}
@@ -198,7 +198,7 @@ a{color:inherit}
 .hang{transform-box:fill-box;transform-origin:50% 0;animation:sway 5s ease-in-out infinite}
 .fly{animation:flyby 26s linear infinite}
 .fly2{animation-duration:34s;animation-delay:-12s}
-.fb{transform-box:fill-box;transform-origin:50% 100%;animation:flap .5s ease-in-out infinite}
+.fb{transform-box:fill-box;transform-origin:50% 100%;animation:flap 1.1s ease-in-out infinite}
 .smoke{animation:puff 9s ease-in-out infinite}
 @media (max-width:600px){.title{padding:0 12px;top:clamp(92px,16vh,150px)}.frame{width:84px}}
 @media (min-width:900px) and (min-aspect-ratio:1/1){.treehouse{transform:translateX(190px)}.deer-wrap{transform:translateX(-70px)}.title{padding:0 clamp(130px,24vw,400px)}}
@@ -315,7 +315,6 @@ a{color:inherit}
 </g>
 <g class="fly"><path class="fb" d="M0 0 q10 -12 20 0 q10 -12 20 0" fill="none" stroke="#3b5c66" stroke-width="3.5" stroke-linecap="round"/></g>
 <g class="fly fly2"><path class="fb" d="M0 0 q8 -10 16 0 q8 -10 16 0" fill="none" stroke="#3b5c66" stroke-width="3" stroke-linecap="round"/></g>
-<rect x="0" y="-300" width="1600" height="1400" filter="url(#paper)" opacity=".9" pointer-events="none"/>
 </svg>
     <svg class="canopy" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><circle cx="3" cy="119" r="82" fill="#234a3b"/><circle cx="46" cy="84" r="48" fill="#2b5a47"/><circle cx="61" cy="53" r="67" fill="#2b5a47"/><circle cx="94" cy="30" r="81" fill="#326650"/><circle cx="134" cy="78" r="69" fill="#2b5a47"/><circle cx="170" cy="86" r="75" fill="#2b5a47"/><circle cx="226" cy="86" r="66" fill="#2b5a47"/><circle cx="243" cy="99" r="83" fill="#326650"/><circle cx="282" cy="36" r="52" fill="#234a3b"/><circle cx="319" cy="112" r="69" fill="#1f4234"/><circle cx="348" cy="46" r="72" fill="#2b5a47"/><circle cx="395" cy="63" r="83" fill="#234a3b"/><circle cx="445" cy="53" r="67" fill="#326650"/><circle cx="464" cy="47" r="48" fill="#2b5a47"/><circle cx="507" cy="92" r="55" fill="#326650"/><circle cx="536" cy="30" r="75" fill="#234a3b"/><circle cx="579" cy="68" r="57" fill="#326650"/><circle cx="624" cy="-17" r="69" fill="#2b5a47"/><circle cx="644" cy="68" r="58" fill="#1f4234"/><circle cx="679" cy="55" r="73" fill="#1f4234"/><circle cx="734" cy="-12" r="83" fill="#326650"/><circle cx="743" cy="48" r="56" fill="#326650"/><circle cx="782" cy="74" r="76" fill="#1f4234"/><circle cx="837" cy="-11" r="82" fill="#326650"/><circle cx="853" cy="16" r="78" fill="#1f4234"/><circle cx="890" cy="68" r="52" fill="#326650"/><circle cx="949" cy="43" r="56" fill="#326650"/><circle cx="969" cy="-11" r="84" fill="#2b5a47"/><circle cx="1012" cy="24" r="49" fill="#1f4234"/><circle cx="1044" cy="30" r="48" fill="#1f4234"/><circle cx="1085" cy="69" r="60" fill="#1f4234"/><circle cx="1125" cy="36" r="73" fill="#1f4234"/><circle cx="1156" cy="47" r="67" fill="#1f4234"/><circle cx="1183" cy="36" r="65" fill="#1f4234"/><circle cx="1220" cy="106" r="77" fill="#1f4234"/><circle cx="1272" cy="68" r="63" fill="#1f4234"/><circle cx="1309" cy="78" r="52" fill="#1f4234"/><circle cx="1344" cy="86" r="73" fill="#326650"/><circle cx="1359" cy="108" r="71" fill="#326650"/><circle cx="1398" cy="106" r="56" fill="#234a3b"/><circle cx="1431" cy="92" r="53" fill="#2b5a47"/><circle cx="1480" cy="26" r="55" fill="#234a3b"/><circle cx="1523" cy="69" r="64" fill="#234a3b"/><circle cx="1546" cy="71" r="49" fill="#2b5a47"/><circle cx="1577" cy="78" r="61" fill="#1f4234"/><circle cx="1630" cy="124" r="67" fill="#234a3b"/></svg>
     <svg class="frame fl" viewBox="0 0 400 900" preserveAspectRatio="xMinYMid slice" aria-hidden="true"><path d="M-30 900 L74 900 C92 640 70 330 118 -10 L-30 -10Z" fill="#274a3c"/>
@@ -367,7 +366,7 @@ a{color:inherit}
 .snap:nth-child(1){transform:rotate(-2.2deg)}
 .snap:nth-child(2){transform:rotate(1.8deg);margin-top:26px}
 .snap::before{content:"";position:absolute;left:50%;top:-13px;width:86px;height:26px;margin-left:-43px;background:rgba(240,180,41,.55);transform:rotate(-3deg)}
-.snap img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px}
+.snap img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:2px}
 .snap figcaption{margin-top:.7em;font-family:'Klee One',serif;font-weight:600;font-size:clamp(.92rem,1.5vw,1.08rem);line-height:1.6;text-align:center}
 .snap small{display:block;font-family:'Zen Maru Gothic',sans-serif;font-weight:500;font-size:.74rem;color:var(--soft)}
 @media (max-width:640px){.snaps{grid-template-columns:minmax(0,1fr)}.snap:nth-child(2){margin-top:0}}
@@ -413,6 +412,12 @@ a{color:inherit}
 
 <style>
 .scn{position:relative}
+.scn .snaps{margin:clamp(26px,4vw,44px) 0}
+.snaps.s3{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.4vw,28px)}
+.snaps.s3 .snap:nth-child(3){transform:rotate(-1.4deg);margin-top:10px}
+.snaps.s1{grid-template-columns:minmax(0,1fr);max-width:560px}
+.t-night .snap{color:#2a3b33}
+@media (max-width:760px){.snaps.s3{grid-template-columns:minmax(0,1fr)}.snaps.s3 .snap{margin-top:0}}
 .bn{display:block;width:100%;height:clamp(230px,36vw,480px)}
 .scn-in{max-width:1060px;margin:0 auto;padding:clamp(34px,5vw,64px) clamp(18px,5vw,64px) clamp(56px,8vw,104px)}
 .scn h2{margin:.5em 0 .7em;font-size:clamp(1.5rem,3.4vw,2.5rem)}
@@ -420,7 +425,7 @@ a{color:inherit}
 .scn .lead{max-width:42em}
 .t-am{background:#eef4dc}.t-noon{background:var(--paper)}.t-eve{background:#f8e3c9}.t-dawn{background:#f7ece0}.t-exit{background:var(--paper)}
 .t-night{background:#172741;color:#eef1f6}.t-night .lead{color:#c9d3e2}.t-night .kicker{color:var(--gold)}.t-night .kicker::before{background:var(--gold)}
-@keyframes twinkle{50%{opacity:.25}}
+@keyframes twinkle{50%{opacity:.6}}
 @keyframes blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
 @keyframes rise{0%{transform:translateY(8px);opacity:0}30%{opacity:.85}100%{transform:translateY(-34px);opacity:0}}
 @keyframes buzz{0%,100%{transform:translate(690px,250px)}25%{transform:translate(740px,222px)}50%{transform:translate(800px,260px)}75%{transform:translate(736px,286px)}}
@@ -482,6 +487,7 @@ details[open] summary::after{transform:rotate(-135deg)}
 details p{font-size:.9rem;color:var(--soft);padding-bottom:1em}
 .end{background:var(--deep);color:#f7f0df;text-align:center;padding:clamp(40px,6vw,72px) 20px;font-size:.88rem}
 .end a{color:var(--gold)}.end p{margin-top:.5em}
+.float2{position:fixed;right:16px;bottom:74px;z-index:20;background:#fffdf6;color:var(--deep);border:2px solid var(--deep);font-weight:700;font-size:.9rem;text-decoration:none;padding:.6em 1.1em;border-radius:999px;box-shadow:0 4px 0 rgba(0,0,0,.2)}
 .float{position:fixed;right:16px;bottom:16px;z-index:20;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;padding:.8em 1.4em;border-radius:999px;box-shadow:0 5px 0 rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .3s}
 .float.on{opacity:1;pointer-events:auto}
 @media (max-width:860px){.mus-grid,.days,.road{grid-template-columns:minmax(0,1fr)}.lay,.lay.base{grid-template-columns:minmax(0,1fr);gap:10px}.lay blockquote::before{display:none}.ssn-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -537,9 +543,9 @@ details p{font-size:.9rem;color:var(--soft);padding-bottom:1em}
 <ellipse cx="24" cy="-46" rx="2.4" ry="11" transform="rotate(20 24 -46)" fill="#f2c4b8"/>
 <circle cx="18" cy="-28" r="14" fill="#f5efe3"/><circle cx="23" cy="-30" r="2.2" fill="#2b1e16"/><circle cx="31" cy="-25" r="2" fill="#e79a8c"/></g></g>
 <g class="bee" transform="translate(690 250)"><ellipse cx="0" cy="0" rx="13" ry="9" fill="#f0b429"/><path d="M-4 -8 V8 M3 -8 V8" stroke="#3b2a1e" stroke-width="3"/><ellipse cx="-2" cy="-11" rx="8" ry="5" fill="#fff" opacity=".85"/></g>
-<rect width="1600" height="520" filter="url(#paper)" opacity=".9" pointer-events="none"/>
 </svg><div class="scn-in"><span class="kicker">午前 ｜ 森の小道</span><h2>動物たちが<br>10の筋肉を案内します。</h2>
 <p class="lead">対話に必要な力を10の筋肉に分けて、1種目30分で鍛えます。体験会で扱えるのはその一部です。合宿では10種目すべてを2日間で体験します。</p>
+<div class="snaps s3"><figure class="snap"><img src="./assets/img/camp-mori/work1.jpg" alt="広い部屋で立ってペアになり話している参加者" width="1000" height="748" loading="lazy"><figcaption>立って動いて、ペアで話します。<small>2026年8月の合宿より</small></figcaption></figure><figure class="snap"><img src="./assets/img/camp-mori/work2.jpg" alt="輪になって身を乗り出している参加者" width="1000" height="748" loading="lazy"><figcaption>身を乗り出して、のぞきこむ場面も。<small>2026年8月の合宿より</small></figcaption></figure><figure class="snap"><img src="./assets/img/camp-mori/work3.jpg" alt="木のテーブルを囲んで書きながら話している参加者" width="1000" height="748" loading="lazy"><figcaption>テーブルを囲んで、書きながら話します。<small>2026年8月の合宿より</small></figcaption></figure></div>
 <ol class="mus-grid"><li class="mus"><div class="mus-pair"><img class="mus-logo" src="./assets/img/camp-mori/icon-curiosity.jpg" alt="好奇心筋の公式ロゴ" width="200" height="200" loading="lazy"><div class="mus-ic"><svg viewBox="-4 -6 108 108" aria-hidden="true"><path d="M30 30 L26 8 L44 24Z M70 30 L74 8 L56 24Z" fill="#b8683a"/><circle cx="50" cy="52" r="32" fill="#c97a45"/><ellipse cx="50" cy="64" rx="20" ry="14" fill="#f1dcc0"/><circle cx="38" cy="50" r="4.4" fill="#2b1e16"/><circle cx="62" cy="50" r="4.4" fill="#2b1e16"/><circle cx="39.4" cy="48.6" r="1.4" fill="#fff"/><circle cx="63.4" cy="48.6" r="1.4" fill="#fff"/><circle cx="50" cy="60" r="3.4" fill="#3b2a1e"/><path d="M46 68 h8 v7 h-8Z" fill="#fff"/></svg></div></div><div class="mus-tx"><span class="mus-no">01</span><b>好奇心筋</b><p>自分と違う意見や知らない世界に対して、警戒ではなく興味を持って向き合う力</p><small>案内役：リス</small></div></li><li class="mus"><div class="mus-pair"><img class="mus-logo" src="./assets/img/camp-mori/icon-listening.jpg" alt="傾聴筋の公式ロゴ" width="200" height="200" loading="lazy"><div class="mus-ic"><svg viewBox="-4 -6 108 108" aria-hidden="true"><path d="M34 22 C30 8 36 4 34 -2 M34 12 L24 6 M66 22 C70 8 64 4 66 -2 M66 12 L76 6" stroke="#8a5a36" stroke-width="4.5" fill="none" stroke-linecap="round"/><ellipse cx="18" cy="38" rx="9" ry="16" transform="rotate(-50 18 38)" fill="#b0763f"/><ellipse cx="82" cy="38" rx="9" ry="16" transform="rotate(50 82 38)" fill="#b0763f"/><ellipse cx="50" cy="54" rx="28" ry="33" fill="#c98b54"/><ellipse cx="50" cy="72" rx="15" ry="12" fill="#e3b382"/><circle cx="38" cy="50" r="4.4" fill="#2b1e16"/><circle cx="62" cy="50" r="4.4" fill="#2b1e16"/><circle cx="39.4" cy="48.6" r="1.4" fill="#fff"/><circle cx="63.4" cy="48.6" r="1.4" fill="#fff"/><ellipse cx="50" cy="68" rx="5" ry="3.6" fill="#3b2a1e"/></svg></div></div><div class="mus-tx"><span class="mus-no">02</span><b>傾聴筋</b><p>論理と感情の両方を深く聴き、相手の言葉をまず丸ごと受け取る力</p><small>案内役：シカ</small></div></li><li class="mus"><div class="mus-pair"><img class="mus-logo" src="./assets/img/camp-mori/icon-empathy.jpg" alt="共感筋の公式ロゴ" width="200" height="200" loading="lazy"><div class="mus-ic"><svg viewBox="-4 -6 108 108" aria-hidden="true"><ellipse cx="38" cy="14" rx="8" ry="24" transform="rotate(-8 38 14)" fill="#f5efe3"/><ellipse cx="62" cy="14" rx="8" ry="24" transform="rotate(8 62 14)" fill="#f5efe3"/><ellipse cx="38" cy="16" rx="3.4" ry="16" transform="rotate(-8 38 16)" fill="#f2c4b8"/><ellipse cx="62" cy="16" rx="3.4" ry="16" transform="rotate(8 62 16)" fill="#f2c4b8"/><circle cx="50" cy="58" r="30" fill="#f5efe3"/><circle cx="38" cy="50" r="4.4" fill="#2b1e16"/><circle cx="62" cy="50" r="4.4" fill="#2b1e16"/><circle cx="39.4" cy="48.6" r="1.4" fill="#fff"/><circle cx="63.4" cy="48.6" r="1.4" fill="#fff"/><path d="M46 62 h8 l-4 5Z" fill="#e79a8c"/><path d="M50 67 v5 M50 72 q-5 4 -9 1 M50 72 q5 4 9 1" stroke="#8a7a6a" stroke-width="2" fill="none" stroke-linecap="round"/></svg></div></div><div class="mus-tx"><span class="mus-no">03</span><b>共感筋</b><p>自分と異なる立場や価値観を持つ人の気持ちに寄り添い、「なぜそう感じるのか」を理解しようとする力</p><small>案内役：ウサギ</small></div></li><li class="mus"><div class="mus-pair"><img class="mus-logo" src="./assets/img/camp-mori/icon-courage.jpg" alt="勇気筋の公式ロゴ" width="200" height="200" loading="lazy"><div class="mus-ic"><svg viewBox="-4 -6 108 108" aria-hidden="true"><circle cx="24" cy="28" r="13" fill="#7a5238"/><circle cx="76" cy="28" r="13" fill="#7a5238"/><circle cx="24" cy="28" r="6" fill="#c79a6c"/><circle cx="76" cy="28" r="6" fill="#c79a6c"/><circle cx="50" cy="54" r="33" fill="#8a5f42"/><ellipse cx="50" cy="66" rx="17" ry="13" fill="#e3c39a"/><circle cx="38" cy="50" r="4.4" fill="#2b1e16"/><circle cx="62" cy="50" r="4.4" fill="#2b1e16"/><circle cx="39.4" cy="48.6" r="1.4" fill="#fff"/><circle cx="63.4" cy="48.6" r="1.4" fill="#fff"/><ellipse cx="50" cy="61" rx="6" ry="4.4" fill="#2b1e16"/><path d="M50 65 v5 q-5 4 -8 0 M50 70 q5 4 8 0" stroke="#2b1e16" stroke-width="2" fill="none" stroke-linecap="round"/></svg></div></div><div class="mus-tx"><span class="mus-no">04</span><b>勇気筋</b><p>批判を恐れず、自分の考えを発言し・行動に移せる力</p><small>案内役：クマ</small></div></li><li class="mus"><div class="mus-pair"><img class="mus-logo" src="./assets/img/camp-mori/icon-opinion.jpg" alt="意見筋の公式ロゴ" width="200" height="200" loading="lazy"><div class="mus-ic"><svg viewBox="-4 -6 108 108" aria-hidden="true"><ellipse cx="50" cy="58" rx="32" ry="28" fill="#3f78a8"/><ellipse cx="50" cy="68" rx="20" ry="15" fill="#f3a94e"/><circle cx="40" cy="48" r="4.4" fill="#1f1a17"/><circle cx="60" cy="48" r="4.4" fill="#1f1a17"/><path d="M42 56 L58 56 L50 67Z" fill="#e9a23b"/><path d="M70 20 q8 -6 14 0 M76 10 q6 -5 11 0" stroke="#e85d26" stroke-width="3.4" fill="none" stroke-linecap="round"/></svg></div></div><div class="mus-tx"><span class="mus-no">05</span><b>意見筋</b><p>「みんなと同じでいい」ではなく、自分の考えを持ち、それを言葉にする力</p><small>案内役：小鳥</small></div></li><li class="mus"><div class="mus-pair"><img class="mus-logo" src="./assets/img/camp-mori/icon-disagreement.jpg" alt="意見の違い筋の公式ロゴ" width="200" height="200" loading="lazy"><div class="mus-ic"><svg viewBox="-4 -6 108 108" aria-hidden="true"><path d="M22 40 L18 6 L46 28Z M78 40 L82 6 L54 28Z" fill="#e2792c"/><path d="M25 30 L22 14 L36 26Z M75 30 L78 14 L64 26Z" fill="#3b2a1e"/><path d="M18 46 Q50 18 82 46 Q76 78 50 90 Q24 78 18 46Z" fill="#ee8a35"/><path d="M26 58 Q50 54 50 90 Q26 80 20 56Z M74 58 Q50 54 50 90 Q74 80 80 56Z" fill="#fff6e6"/><circle cx="38" cy="50" r="4.4" fill="#2b1e16"/><circle cx="62" cy="50" r="4.4" fill="#2b1e16"/><circle cx="39.4" cy="48.6" r="1.4" fill="#fff"/><circle cx="63.4" cy="48.6" r="1.4" fill="#fff"/><ellipse cx="50" cy="82" rx="5" ry="3.8" fill="#2b1e16"/></svg></div></div><div class="mus-tx"><span class="mus-no">06</span><b>意見の違い筋</b><p>多数派や権威に流されず、「私は違う意見です」と建設的に伝える力</p><small>案内役：キツネ</small></div></li><li class="mus"><div class="mus-pair"><img class="mus-logo" src="./assets/img/camp-mori/icon-confidence.jpg" alt="自信を持って伝える筋の公式ロゴ" width="200" height="200" loading="lazy"><div class="mus-ic"><svg viewBox="-4 -6 108 108" aria-hidden="true"><path d="M22 30 L26 8 L42 26Z M78 30 L74 8 L58 26Z" fill="#8f7a66"/><ellipse cx="50" cy="56" rx="32" ry="34" fill="#8f7a66"/><ellipse cx="50" cy="70" rx="20" ry="16" fill="#d9c7a8"/><circle cx="37" cy="46" r="13" fill="#fff"/><circle cx="63" cy="46" r="13" fill="#fff"/><circle cx="37" cy="46" r="6" fill="#2b1e16"/><circle cx="63" cy="46" r="6" fill="#2b1e16"/><path d="M44 56 L56 56 L50 67Z" fill="#e9a23b"/></svg></div></div><div class="mus-tx"><span class="mus-no">07</span><b>自信を持って伝える筋</b><p>うまく話せなくても、自分の言葉で伝えようとする力。完璧でなくていい</p><small>案内役：フクロウ</small></div></li><li class="mus"><div class="mus-pair"><img class="mus-logo" src="./assets/img/camp-mori/icon-compromise.jpg" alt="良い妥協筋の公式ロゴ" width="200" height="200" loading="lazy"><div class="mus-ic"><svg viewBox="-4 -6 108 108" aria-hidden="true"><circle cx="24" cy="28" r="12" fill="#6e5a48"/><circle cx="76" cy="28" r="12" fill="#6e5a48"/><ellipse cx="50" cy="56" rx="34" ry="31" fill="#a08566"/><path d="M18 52 Q32 36 46 50 Q36 66 20 62Z M82 52 Q68 36 54 50 Q64 66 80 62Z" fill="#4a3a2e"/><ellipse cx="50" cy="70" rx="16" ry="12" fill="#f1e3c8"/><circle cx="34" cy="52" r="4.2" fill="#fff"/><circle cx="66" cy="52" r="4.2" fill="#fff"/><circle cx="34" cy="52" r="2.2" fill="#1f1a17"/><circle cx="66" cy="52" r="2.2" fill="#1f1a17"/><ellipse cx="50" cy="66" rx="5" ry="3.8" fill="#2b1e16"/></svg></div></div><div class="mus-tx"><span class="mus-no">08</span><b>良い妥協筋</b><p>自分が譲れないものを守りながら、相手が譲れないものも取り込み、お互いが納得できる状態を生み出す力</p><small>案内役：タヌキ</small></div></li><li class="mus"><div class="mus-pair"><img class="mus-logo" src="./assets/img/camp-mori/icon-activist.jpg" alt="行動筋の公式ロゴ" width="200" height="200" loading="lazy"><div class="mus-ic"><svg viewBox="-4 -6 108 108" aria-hidden="true"><path d="M26 34 Q50 4 74 34Z" fill="#d9483b"/><ellipse cx="50" cy="56" rx="30" ry="30" fill="#f5efe3"/><path d="M22 50 Q30 40 44 48 Q34 56 22 50Z M78 50 Q70 40 56 48 Q66 56 78 50Z" fill="#2b2b2b"/><circle cx="37" cy="48" r="4" fill="#1f1a17"/><circle cx="63" cy="48" r="4" fill="#1f1a17"/><path d="M44 56 L56 56 L50 82Z" fill="#6b6b6b"/><path d="M30 74 h6 M64 74 h6 M34 82 h6 M60 82 h6" stroke="#2b2b2b" stroke-width="3" stroke-linecap="round"/></svg></div></div><div class="mus-tx"><span class="mus-no">09</span><b>行動筋</b><p>「誰かがやればいい」ではなく、自分事として動き出す力</p><small>案内役：キツツキ</small></div></li><li class="mus"><div class="mus-pair"><img class="mus-logo" src="./assets/img/camp-mori/icon-mobilisation.jpg" alt="巻き込み筋の公式ロゴ" width="200" height="200" loading="lazy"><div class="mus-ic"><svg viewBox="-4 -6 108 108" aria-hidden="true"><ellipse cx="30" cy="34" rx="18" ry="11" transform="rotate(-24 30 34)" fill="#fff" opacity=".9" stroke="#cfd8dc" stroke-width="2"/><ellipse cx="70" cy="34" rx="18" ry="11" transform="rotate(24 70 34)" fill="#fff" opacity=".9" stroke="#cfd8dc" stroke-width="2"/><ellipse cx="50" cy="60" rx="29" ry="27" fill="#f0b429"/><path d="M24 52 Q50 44 76 52 M22 66 Q50 58 78 66 M30 80 Q50 74 70 80" stroke="#3b2a1e" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="40" cy="46" r="4" fill="#2b1e16"/><circle cx="60" cy="46" r="4" fill="#2b1e16"/><path d="M42 22 q-6 -12 -14 -12 M58 22 q6 -12 14 -12" stroke="#3b2a1e" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div></div><div class="mus-tx"><span class="mus-no">10</span><b>巻き込み筋</b><p>一人ではできないことを実現するために、周囲の人を巻き込み、協力を得ながら前に進めていく力</p><small>案内役：ミツバチ</small></div></li></ol>
 <p class="caution">左がデモクラシーフィットネスの公式ロゴ、右がこのページの案内役です。</p>
 <h3>2日間の時間割</h3>
@@ -596,7 +602,6 @@ details p{font-size:.9rem;color:var(--soft);padding-bottom:1em}
 <ellipse cx="79" cy="-122" rx="11" ry="8.5" fill="#e3b382"/>
 <circle cx="88" cy="-123" r="3.4" fill="#3b2a1e"/><circle cx="65" cy="-132" r="3" fill="#2b1e16"/><circle cx="66" cy="-133" r="1" fill="#fff"/>
 </g></g></g>
-<rect width="1600" height="520" filter="url(#paper)" opacity=".9" pointer-events="none"/>
 </svg><div class="scn-in"><span class="kicker">昼 ｜ タープの広場</span><h2>この2日間は<br>4つの層でできています。</h2>
 <p class="lead">2026年8月の合宿のアンケートを読み返すと、参加者が受け取ったものは1つではありませんでした。進行・プログラム・場・時間の4つが重なり、その下に1つの問題意識があります。</p>
 <div class="lay" id="four-layers" style="--c:#e85d26"><b><small>LAYER 01</small>進行</b><div><h4>ワークの意図まで言葉にします。</h4><p>進行は森本康仁が担当します。さまざまな業界と職種で数百回以上の研修やワークショップを設計し、進行してきた経験から、このプログラムの特徴を語ります。なぜこの形なのか、言葉の定義は何か、それぞれの現場の問題がどんな構造から生まれているのかまで話します。</p></div><blockquote>「ただワークを行うだけではなく、ワークの設計背景や意図の共有、言葉の定義のディスカッションがとても良かった。」<cite>2026年8月の合宿 参加者</cite></blockquote></div>
@@ -652,10 +657,10 @@ details p{font-size:.9rem;color:var(--soft);padding-bottom:1em}
 <ellipse cx="79" cy="-122" rx="11" ry="8.5" fill="#e3b382"/>
 <circle cx="88" cy="-123" r="3.4" fill="#3b2a1e"/><circle cx="65" cy="-132" r="3" fill="#2b1e16"/><circle cx="66" cy="-133" r="1" fill="#fff"/>
 </g></g></g>
-<rect width="1600" height="520" filter="url(#paper)" opacity=".9" pointer-events="none"/>
 </svg><div class="scn-in"><span class="kicker">夕方 ｜ 森の台所</span><h2>夕食のカレーは<br>みんなでつくります。</h2>
 <p class="lead">1日目の夕方は参加者みんなで大鍋のカレーをつくります。会場のTAKIVIVAが用意している協働のプログラムです。手を動かしながらの会話も、この合宿の大事な時間です。</p>
 <p class="voice">「参加者の皆さんで一緒にカレーを作り、忌憚なくお喋りした時間も楽しい豊かさのある時間で、満足度はかなり高いです。」<cite>2026年8月の合宿 参加者</cite></p>
+<div class="snaps s2"><figure class="snap"><img src="./assets/img/camp-mori/cook.jpg" alt="厨房で野菜を切る参加者" width="1000" height="748" loading="lazy"><figcaption>切る人、洗う人。台所もにぎやかです。<small>2026年8月の合宿より</small></figcaption></figure><figure class="snap"><img src="./assets/img/camp-mori/curry.jpg" alt="大鍋いっぱいのカレー" width="1000" height="748" loading="lazy"><figcaption>大鍋いっぱいのカレーができました。<small>2026年8月の合宿より</small></figcaption></figure></div>
 <p class="note-card">朝食はTAKIVIVAがご用意し、昼食は外部手配のお弁当です。食事は1日目の昼・夕、2日目の朝・昼の計4回で、宿泊費に含まれます。アレルギーや食事制限は事前にご相談ください。</p></div></section><section class="scn t-night" id="takibi"><svg class="bn" viewBox="0 0 1600 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="夜の焚き火。星空の下で火が燃え、丸太の椅子が火を囲んでいる。枝にフクロウがいる">
 <defs><linearGradient id="sky-takibi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101c33"/><stop offset="0.6" stop-color="#1c3352"/><stop offset="1" stop-color="#2b4a63"/></linearGradient>
 <radialGradient id="gl-takibi" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9a0" stop-opacity=".95"/><stop offset="1" stop-color="#ffe9a0" stop-opacity="0"/></radialGradient></defs>
@@ -685,9 +690,9 @@ details p{font-size:.9rem;color:var(--soft);padding-bottom:1em}
 <path d="M0 150 C120 140 220 160 330 150" stroke="#0c2029" stroke-width="18" fill="none" stroke-linecap="round"/>
 <g transform="translate(250 150)"><ellipse cx="0" cy="-34" rx="30" ry="38" fill="#8f7a66"/><ellipse cx="0" cy="-24" rx="19" ry="24" fill="#d9c7a8"/><path d="M-26 -62 L-14 -80 L-6 -62Z M26 -62 L14 -80 L6 -62Z" fill="#8f7a66"/>
 <circle cx="-11" cy="-46" r="11" fill="#fff"/><circle cx="11" cy="-46" r="11" fill="#fff"/><circle class="blink" cx="-11" cy="-46" r="5" fill="#2b1e16"/><circle class="blink" cx="11" cy="-46" r="5" fill="#2b1e16"/><path d="M-5 -37 L5 -37 L0 -28Z" fill="#e9a23b"/></g>
-<rect width="1600" height="520" filter="url(#paper)" opacity=".9" pointer-events="none"/>
 </svg><div class="scn-in"><span class="kicker">夜 ｜ 焚き火</span><h2>夜は火を囲んで<br>語り合います。</h2>
 <p class="lead">日中のワークで耕した問いを、夜の火のまわりで深めます。スマホを置いて、ただ語り合う時間です。昼のワークではまだ言葉になっていなかったものが、火のゆらぎの前でぽつりぽつりと言葉になっていきます。</p>
+<div class="snaps s2"><figure class="snap"><img src="./assets/img/camp-mori/fire1.jpg" alt="夕暮れに焚き火を囲む参加者" width="1000" height="748" loading="lazy"><figcaption>日が暮れるころ、火のまわりに集まります。<small>2026年8月の合宿より</small></figcaption></figure><figure class="snap"><img src="./assets/img/camp-mori/fire2.jpg" alt="夜、タープの下で焚き火を囲む参加者" width="1000" height="748" loading="lazy"><figcaption>夜は火を囲んで、ゆっくり話します。<small>2026年8月の合宿より</small></figcaption></figure></div>
 <p class="note-card">夜のセッションは20:00〜21:30で、自由参加です。会場では自社製造のクラフトビールやワインの販売があり、お好きな飲み物の持ち込みもできます。</p></div></section><section class="scn t-dawn" id="treehouse"><svg class="bn" viewBox="0 0 1600 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="翌朝、ツリーハウスのデッキから見た森。朝日が浅間山の横から昇る">
 <defs><linearGradient id="sky-treehouse" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd9e6"/><stop offset="0.5" stop-color="#f9dcc8"/><stop offset="1" stop-color="#ffd9a0"/></linearGradient>
 <radialGradient id="gl-treehouse" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9a0" stop-opacity=".95"/><stop offset="1" stop-color="#ffe9a0" stop-opacity="0"/></radialGradient></defs>
@@ -719,9 +724,9 @@ details p{font-size:.9rem;color:var(--soft);padding-bottom:1em}
 <circle cx="10" cy="-36" r="11" fill="#c97a45"/><path d="M4 -45 L3 -55 L11 -47Z" fill="#b8683a"/>
 <circle cx="14" cy="-38" r="2" fill="#2b1e16"/><circle cx="20" cy="-33" r="1.8" fill="#3b2a1e"/>
 <circle cx="18" cy="-20" r="5" fill="#8a5a36"/></g></g>
-<rect width="1600" height="520" filter="url(#paper)" opacity=".9" pointer-events="none"/>
 </svg><div class="scn-in"><span class="kicker">翌朝 ｜ ツリーハウス</span><h2>朝は森を歩いて<br>ツリーハウスへ。</h2>
 <p class="lead">2日目の朝は散歩と自由時間です。会場から歩いてすぐの場所にツリーハウスがあります。森の中で、昨日の問いを抱えて歩きます。</p>
+<div class="snaps s1"><figure class="snap"><img src="./assets/img/camp-mori/tree.jpg" alt="森の中に建つ木のツリーハウス" width="1000" height="748" loading="lazy"><figcaption>会場から歩いてすぐの、ほんとうのツリーハウスです。<small>2026年8月の合宿より</small></figcaption></figure></div>
 <h3>この2日間はゴールではなく、はじまりです。</h3>
 <ol class="road">
 <li><small>STEP 1　今ここ</small><b>2日間合宿</b><p>対話の10の筋肉を、頭ではなく体で覚える。多様な立場の仲間と、合宿の濃い時間を過ごす。</p></li>
@@ -784,7 +789,6 @@ details p{font-size:.9rem;color:var(--soft);padding-bottom:1em}
 <circle cx="13" cy="-9" r="9.5" fill="#3f78a8"/><path d="M21 -10 L30 -7 L21 -4 Z" fill="#e9a23b"/>
 <circle cx="15" cy="-11" r="1.9" fill="#1f1a17"/><path d="M-10 -3 Q-2 -12 8 -2 Q-2 4 -10 -3Z" fill="#2f5f88"/>
 <path d="M-2 12 L-2 19 M5 12 L5 19" stroke="#6b4a2c" stroke-width="2" stroke-linecap="round"/></g>
-<rect width="1600" height="520" filter="url(#paper)" opacity=".9" pointer-events="none"/>
 </svg><div class="scn-in"><span class="kicker">森の出口 ｜ お申込み</span><h2>立て札を読んで<br>行く季節を選んでください。</h2>
 <p class="lead">会場はいずれも北軽井沢のTAKIVIVA、土日の1泊2日です。定員は各回25名で、定員に達した時点で受付を締め切ります。</p>
 <div class="ssn-grid" id="register"><div class="ssn" style="--c:#cfe7f0"><b>冬</b><p class="ssn-d">2027年1月9日（土）・10日（日）</p><p class="ssn-s">早割の締切　12月20日（日）<br>お申込みの締切　12月29日（火）</p><a class="btn" href="https://kizukikumitate.kit.com/c50b940c55" target="_blank" rel="noopener">冬の回に申し込む →</a></div><div class="ssn" style="--c:#f6d4dc"><b>春</b><p class="ssn-d">2027年5月8日（土）・9日（日）</p><p class="ssn-s">早割の締切　3月8日（月）<br>お申込みの締切　5月1日（土）</p><a class="btn" href="https://kizukikumitate.kit.com/4da5365e78" target="_blank" rel="noopener">春の回に申し込む →</a></div><div class="ssn" style="--c:#cfe6a2"><b>夏</b><p class="ssn-d">2027年8月21日（土）・22日（日）</p><p class="ssn-s">早割の締切　6月21日（月）<br>お申込みの締切　8月14日（土）</p><a class="btn" href="https://kizukikumitate.kit.com/2b00957fd6" target="_blank" rel="noopener">夏の回に申し込む →</a></div><div class="ssn" style="--c:#f4cf9a"><b>秋</b><p class="ssn-d">2027年11月6日（土）・7日（日）</p><p class="ssn-s">早割の締切　9月6日（月）<br>お申込みの締切　10月30日（土）</p><a class="btn" href="https://kizukikumitate.kit.com/3738c1da5c" target="_blank" rel="noopener">秋の回に申し込む →</a></div></div>
@@ -807,6 +811,7 @@ details p{font-size:.9rem;color:var(--soft);padding-bottom:1em}
 <h3>よくある質問</h3>
 <details><summary>政治的な議論をする合宿ですか？</summary><p>いいえ。「デモクラシーフィットネス」は政党や政策の議論をするものではありません。組織・チーム・家族・地域における日常の対話に活かせる「対話の筋肉」を鍛えるトレーニングです。デンマーク発祥のコンセプト（公式サイト： www.democracyfitness.org ）で、政治的立場にかかわらず、誰もが活用できる実践的なメソッドです。</p></details><details><summary>一人で申し込んでも大丈夫ですか？</summary><p>もちろんです。これまでの開催でも、参加者の半数以上は一人での申込みです。2日間の構成上、自然と関係が深まる設計になっているので、初対面の方とも安心して取り組めます。一人でじっくり自分の対話力に向き合いたい方にもおすすめです。</p></details><details><summary>デモクラシーフィットネス自体が初めてですが、ついていけますか？</summary><p>大丈夫です。むしろ初めて触れる方を歓迎しています。プログラムは「10の筋肉」を順を追って一つひとつ体験する設計になっており、参加者全員が同じスタートラインから始められるように構成されています。体験会への参加歴は問いません。なお、デモクラシーフィットネスの「トレーニング」は1種目30分が基本単位で、本合宿はその10種目すべてを2日間で行うものです（2時間の体験会は、その中の一部を扱うワークショップです）。</p></details><details><summary>会社の研修費として参加できますか？領収書・請求書は発行可能ですか？</summary><p>はい、株式会社きづきくみたてワンダーラボ名義で 請求書・領収書を発行可能 です。法人決済での参加・経費精算にもご対応します。お申込みフォームの備考欄に「請求書発行希望」「宛名」「インボイス番号の要否」などをご記入ください。法人としての研修費・人材開発費・組織開発予算の対象としてご活用いただいた実績も多数あります。なお、自社のチームだけで合宿を行いたい場合は、公募のこのキャンプではなく 軽井沢オフサイト・経営合宿（企業向け・貸切） をご覧ください。</p></details><details><summary>服装や持ち物の指定はありますか？</summary><p>動きやすい服装と 動きやすい靴 でお越しください（ワークによっては立って動いたり、屋外で過ごす時間もあります）。北軽井沢の夜は夏でも涼しく、 例年15℃前後まで冷え込むこともある ため、羽織れるものや薄手の防寒具を1枚お持ちいただくと安心です。館内でリラックスできる スリッパやサンダル もあると快適です。筆記用具は会場でも用意していますが、お気に入りのノートがあれば持参を。寝具・タオル類は会場で提供されますが、 寝巻きや歯ブラシなど、宿泊のために必要なものはご持参ください 。</p></details><details><summary>宿泊の部屋タイプは？</summary><p>宿泊は個人での内省を深めるために意図的に設計された小さな個人スペース「 ReGo 」と、通常の個室の2タイプからお選びいただけます。詳細はTAKIVIVA公式サイトの 宿泊スペース紹介ページ をご覧ください。お申込み時に宿泊のご希望（部屋タイプ）をうかがい、こちらで取りまとめます。宿泊費のお支払いは当日、TAKIVIVA受付にて直接ご精算いただきます（現金・クレジットカード等／部屋数に限りがあるため先着順）。</p></details><details><summary>日帰りや、近くの別の宿に泊まっての参加はできますか？お子様連れは？</summary><p>はい、可能です。日帰り・外部宿泊の方は、宿泊費の代わりに2日間の会場利用料として1名 ¥13,500（宿泊の半額）を会場TAKIVIVAへお支払いいただきます。お子様も同様に1名 ¥13,500（半額）です。プログラムは2日間通しで進むため、両日ともご参加ください。お子さんは、テーマによって一部難しい部分もありますが、小学校高学年以上であれば参加可能です。親子でのご参加も大歓迎です。お子様連れの場合は、お申込み後の確認メールで人数と学年をお知らせください。</p></details><details><summary>食事の対応（アレルギー・ベジタリアン等）はできますか？</summary><p>事前にご相談いただければ、可能な範囲で対応いたします。夕食は参加者みんなでカレーをつくり、朝食はTAKIVIVAが用意します。大鍋でまとめて調理するため、お一人分だけ食材を抜いた別料理として用意することが難しい場合があります（大鍋で調理するものなど）。使用食材についてはできる限り明記しますので、 最終的にはご自身で内容をご確認のうえご判断いただき、必要に応じて別途お食事をご用意いただく 形となる可能性があります。ランチは外部手配のお弁当となります。アレルギー・ベジタリアン・ヴィーガン・宗教上の食事制限など、お申込みフォームの備考欄に詳細をお書きください。</p></details><details><summary>夜にお酒は飲めますか？</summary><p>はい、いくつかの選択肢があります。TAKIVIVA敷地内で自社製造の クラフトビールやワイン の販売があるほか、お好きなお酒を各自でお持ち込みいただくこともできます（冷蔵庫の利用可）。隣接する スウィートグラスキャンプ場の売店 （8:00〜19:00営業）でも購入可能です。お車があれば近所のコンビニでの現地調達もできます。</p></details><details><summary>軽井沢駅からの交通手段は？</summary><p>東京駅から軽井沢駅まで北陸新幹線で約70分。会場のTAKIVIVAは群馬県の北軽井沢（浅間山の麓）にあり、軽井沢駅からは車で約30分です。 初日10時のオープニングに間に合わせるには、9時15分までに軽井沢駅にご到着いただくことをおすすめします。 会場での現地集合・現地解散とし、軽井沢駅から会場までの移動は各自手配をお願いしています。お車の相乗りやタクシーの乗り合わせを調整しやすいよう、参加者同士の連絡用チャットをご用意します。お車での来場も可能です（駐車場あり）。会場までの詳しいアクセス情報は TAKIVIVA公式サイトのアクセスページ もご参照ください。</p></details><details><summary>どうしても2日とも参加できないのですが、1日だけの参加はできますか？</summary><p>本合宿は2日間ひとつのプログラムとして設計しているため、原則として1日のみの参加は受け付けておりません。短時間の体験を希望される方は、東京や名古屋で開催される体験会（2時間のワークショップ形式。30分のトレーニングを含みます）をご検討ください。 詳しくはこちら 。</p></details></div></section>
 <footer class="end"><p>合宿版 デモクラシーフィットネス 2027 in 北軽井沢</p><p>お問い合わせ：y.morimoto@kizukikumitate.com</p><p><a href="./democracy-fitness-camp-2027-detail.html#tokusho">特定商取引法に基づく表記</a>　｜　<a href="./democracy-fitness-camp-2027-detail.html">会場・部屋・プロフィールなど、くわしい説明 →</a></p><p><a href="./index.html">きづきくみたて工房 トップへ</a>　｜　<a href="./democracy-fitness.html">デモクラシーフィットネスの開催予定</a></p></footer>
+<a class="float2" href="./democracy-fitness-camp-2027-detail.html">くわしい説明 →</a>
 <a class="float" id="float" href="#deguchi">お申込みへ →</a>
 
 <script>
@@ -818,14 +823,15 @@ details p{font-size:.9rem;color:var(--soft);padding-bottom:1em}
     if(b){var s=b.closest('.ssn');gtag('event','begin_checkout',{currency:'JPY',items:[{item_id:'camp2027',item_name:'北軽井沢合宿2027',item_variant:s?s.querySelector('b').textContent:''}]});return;}
     var f=e.target.closest('a.float');
     if(f)gtag('event','select_item',{item_list_name:'camp2027_cta',items:[{item_id:'camp2027',item_name:'float'}]});
+    if(e.target.closest('a.float2'))gtag('event','select_item',{item_list_name:'camp2027_cta',items:[{item_id:'camp2027_detail',item_name:'float_detail'}]});
   });
   var enter=document.getElementById('enter'),stage=document.getElementById('stage'),tick=false;
   var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var sc=stage.querySelector('.scene');
-  function fit(){sc.setAttribute('viewBox',(window.innerWidth/window.innerHeight<0.8)?'430 -220 740 1180':'0 0 1600 900');}
+  var vb='';function fit(){var v=(window.innerWidth/window.innerHeight<0.8)?'430 -220 740 1180':'0 0 1600 900';if(v!==vb){vb=v;sc.setAttribute('viewBox',v);}}
   function upd(){
     tick=false;
-    var max=enter.offsetHeight-window.innerHeight;
+    var max=enter.offsetHeight-stage.offsetHeight;
     var p=max>0?Math.min(1,Math.max(0,window.scrollY/max)):0;
     stage.style.setProperty('--p',still?0:p.toFixed(4));
     document.getElementById('float').classList.toggle('on',window.scrollY>max+200);
