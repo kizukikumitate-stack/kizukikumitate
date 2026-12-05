@@ -83,6 +83,7 @@ LATE_REVEAL = {
     "tou-chikara.html": "図解シリーズ6（縦に長い読み物）。同上の理由で読み終わりで出す",
     "gakko-kyoiku-hikaku.html": "図解シリーズ7（縦に長い読み物）。同上の理由で読み終わりで出す",
     "democracy-towa.html": "図解シリーズ8（縦に長い読み物）。同上の理由で読み終わりで出す",
+    "shintai-chisei.html": "図解シリーズ9（縦に長い読み物）。同上の理由で読み終わりで出す",
 }
 
 EXCLUDE = {

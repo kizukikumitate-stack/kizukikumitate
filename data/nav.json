@@ -354,6 +354,11 @@
             "desc": "図解シリーズ8。語源、制度と営みの違い、8つの「ではない／である」、組織の一週間で整理する"
           },
           {
+            "label": "図解9｜身体知性とは何か",
+            "href": "shintai-chisei.html",
+            "desc": "図解シリーズ9。頭でわかることと身体でわかることの違い、伝達と研修だけでは届かない理由、鍛え方を整理する"
+          },
+          {
             "label": "おすすめTED集",
             "href": "ted-collection.html",
             "desc": "平和と民主主義とお金の流れを学ぶTEDトーク16本"
@@ -990,6 +995,10 @@
     },
     {
       "path": "democracy-towa.html",
+      "variant": "standard"
+    },
+    {
+      "path": "shintai-chisei.html",
       "variant": "standard"
     }
   ],
