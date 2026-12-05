@@ -746,7 +746,7 @@
       "variant": "event"
     },
     {
-      "path": "democracy-fitness-camp-2027.html",
+      "path": "democracy-fitness-camp-2027-detail.html",
       "variant": "event",
       "logo_priority": true
     },
@@ -1117,6 +1117,10 @@
     {
       "path": "takibi-innovation-camp.html",
       "reason": "TAKIBI INNOVATION CAMP（合宿型オープンイノベーション）のコンセプト兼パイロットクラス募集LP。焚き火の闇夜×炎色の独自世界観のため共通ナビ・フッター・回遊・棚は出さない（facilitator-training と同方針・2026-08-14 追加）"
+    },
+    {
+      "path": "democracy-fitness-camp-2027.html",
+      "reason": "合宿2027の申込ページ＝森の絵本版（入口から出口まで1本の森として読む独自の世界観）。共通ナビ・フッターは出さず、くわしい説明は democracy-fitness-camp-2027-detail.html に分離（2026-12-05 森本さん確定）"
     },
     {
       "path": "taiwa-no-niwa.html",
