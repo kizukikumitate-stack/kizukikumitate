@@ -36,6 +36,9 @@ SERIES = [
     ("gakko-kyoiku-hikaku.html", "日本の教育を世界と比べる", "15歳の学力から大人の暮らしまでを国際調査のデータで比べ、強みと伸び代、家庭と地域での補い方を考えます。"),
     ("democracy-towa.html", "デモクラシーとは何であって何でないか", "語源、制度と営みの違い、8つの「ではない／である」、デモクラシーが息づく組織の一週間を図で整理します。"),
     ("shintai-chisei.html", "身体知性とは何か", "頭でわかることと身体でわかることの違い、伝達と研修だけでは届かない理由、鍛え方と注意点を図で整理します。"),
+    ("pisa-2025.html", "PISA2025で見る日本と世界", "3分野でOECD加盟国中1位の一方、点数の低下と低得点層の増加、学習への関与の低さを図で整理します。"),
+    ("gakushu-shidoyoryo.html", "次の学習指導要領で何が変わるのか", "審議まとめをもとに、3つの方向性、情報の新しい教科、調整授業時数制度、評価の変わり方を図で整理します。"),
+    ("shinriteki-anzensei.html", "心理的安全性とは何であって何でないか", "定義、6つの「ではない／である」、4つのゾーン、つくり方と注意点を図で整理します。"),
 ]
 START, END = "<!-- ZUKAI-SERIES START -->", "<!-- ZUKAI-SERIES END -->"
 # 色はリテラル。ページごとに var() の値が違うため（シリーズ1は独自パレット）。
@@ -95,6 +98,9 @@ PAIRS = {
     "gakko-kyoiku-hikaku.html": ["df", "pta", "dialogue"],
     "democracy-towa.html": ["dialogue", "od", "taiken"],
     "shintai-chisei.html": ["lsp", "df", "taiken"],
+    "pisa-2025.html": ["df", "pta", "dialogue"],
+    "gakushu-shidoyoryo.html": ["df", "dialogue", "pta"],
+    "shinriteki-anzensei.html": ["dialogue", "df", "topaasia"],
 }
 VSTART, VEND = "<!-- ZUKAI-SVC START -->", "<!-- ZUKAI-SVC END -->"
 # 全セレクタを .zsv 配下に閉じ込め、色はリテラル（ページごとに var() の値が違うため）。

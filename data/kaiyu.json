@@ -1568,6 +1568,51 @@
         "tou-chikara",
         "lsp"
       ]
+    },
+    {
+      "id": "pisa-2025",
+      "path": "pisa-2025.html",
+      "title": "図解で見る PISA2025の日本と世界",
+      "tag": "世界の知恵",
+      "desc": "3分野すべてOECD加盟国中1位。でも点数は下がりました。順位の先まで読みます。",
+      "theme": "paper",
+      "category": "chie",
+      "added": "2026-12-05",
+      "band": true,
+      "next": [
+        "gakko-kyoiku-hikaku",
+        "democracy-fitness"
+      ]
+    },
+    {
+      "id": "gakushu-shidoyoryo",
+      "path": "gakushu-shidoyoryo.html",
+      "title": "図解で見る 次の学習指導要領で何が変わるのか",
+      "tag": "世界の知恵",
+      "desc": "2030年度から小学校で。審議まとめをもとに、変わるところを図で整理します。",
+      "theme": "paper",
+      "category": "chie",
+      "added": "2026-12-05",
+      "band": true,
+      "next": [
+        "pisa-2025",
+        "gakko-kyoiku-hikaku"
+      ]
+    },
+    {
+      "id": "shinriteki-anzensei",
+      "path": "shinriteki-anzensei.html",
+      "title": "図解で見る 心理的安全性とは何であって何でないか",
+      "tag": "世界の知恵",
+      "desc": "ぬるま湯ではなく、率直に話せること。6つの対と4つのゾーンで整理します。",
+      "theme": "paper",
+      "category": "chie",
+      "added": "2026-12-05",
+      "band": true,
+      "next": [
+        "taiwa-towa",
+        "dialogue-program"
+      ]
     }
   ]
 }
