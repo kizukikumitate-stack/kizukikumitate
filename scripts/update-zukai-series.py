@@ -12,6 +12,12 @@
 違うので、新しい回を作るときは冒頭の好きな位置にこの2行のマーカーを置いてから実行する
 （マーカーが無いページは --check で失敗する）。
 
+ページ下の「相性のよいプログラム」（サービスページへの案内）も同じスクリプトで生成する。
+正は下の SERVICES（サービスの台帳）と PAIRS（どの回にどれを出すか）。
+各ページの <!-- ZUKAI-SVC START --> 〜 <!-- ZUKAI-SVC END --> が生成物で、シリーズ帯の直前に入る。
+図解を足すときは PAIRS にも1行足す（無いと実行時に失敗する）。有料商品のページは載せない
+（有料は無料版の先でだけ見せる方針のため）。
+
   python3 scripts/update-zukai-series.py          生成
   python3 scripts/update-zukai-series.py --check  差分があれば exit 1
 """
@@ -58,6 +64,82 @@ CSS = """<style>
 .zsn .zsn-t{font-size:18px}
 }
 </style>"""
+
+
+# ── 相性のよいプログラム（サービスページへの案内） ──────────────────────────
+# キー: (パス, 小見出し, 名前, 説明)。説明は各サービスページの description に合わせる。
+SERVICES = {
+    "df": ("democracy-fitness.html", "体験型プログラム", "デモクラシーフィットネス", "対話、合意形成、意思決定を支える10の筋肉を鍛える体験型プログラムです。体験会と合宿も開いています。"),
+    "dialogue": ("dialogue-program.html", "組織向け研修", "対話力向上プログラム", "年4回・5日間で組織の対話力を高める研修です。LEGO® SERIOUS PLAY® とデモクラシーフィットネスを組み合わせます。"),
+    "lsp": ("lsp.html", "ワークショップ", "LEGO® SERIOUS PLAY®", "レゴブロックで考えを形にし、全員が手を動かして全員が語る場をつくります。"),
+    "topaasia": ("topaasia.html", "カード型の対話メソッド", "Topaasia（トパーシア）", "フィンランド発のカード型対話メソッドです。1on1や管理職研修の対話の入口をつくります。"),
+    "kenshu": ("kenshu.html", "研修を探す", "研修一覧", "新入社員から管理職まで。講義で終わらせず全員が手と頭を動かす形で設計します。"),
+    "taiken": ("taikengata-kenshu.html", "研修を探す", "体験型研修", "聞くだけで終わらない研修です。目的に合わせて手法を組み合わせて設計します。"),
+    "shikou": ("shikouryoku-series.html", "年間プログラム", "思考力強化シリーズ", "2か月に1回・全6回。問いを立てる力や仮説思考を1年かけて身につけます。"),
+    "kaisou": ("kaisoubetsu-series.html", "年間プログラム", "階層別 年間シリーズ研修", "3年目、中堅、新任管理職向け。学ぶ、職場で使う、振り返るを1年間繰り返します。"),
+    "edu": ("education-program.html", "教育担当者向け", "教育担当者向けプログラム", "課題の診断から育成計画まで、研修を設計する思考の型を身につけます。"),
+    "od": ("od-program.html", "組織開発", "組織開発プログラム", "組織がなぜ動かないのかを診断し、自社のフィールドワークを通じて変革の実践力を養います。"),
+    "dfcareer": ("democracy-fitness-career.html", "個人向け", "デモクラシーフィットネス × キャリア開発", "意見を持ち、伝え、巻き込む力を鍛えます。転職しても残っても効く力です。"),
+    "pta": ("pta-korekara.html", "保護者・地域向け", "PTAのこれから", "データと論点を整理した案内所です。どの結論も勧めず対話の入口を用意します。"),
+}
+# どの回にどのサービスを出すか（3つまで）。democracy-towa は本文にデモクラシーフィットネスの
+# 案内があるので、ここでは重ならないものを出す。
+PAIRS = {
+    "ima-hitsuyona-gakushu.html": ["kenshu", "lsp", "df"],
+    "minshushugi-kyoiku-rekishi.html": ["df", "dialogue", "kenshu"],
+    "minshushugi-kyoiku-roadmap.html": ["df", "dfcareer", "dialogue"],
+    "taiwa-towa.html": ["dialogue", "df", "topaasia"],
+    "shain-kyoiku-kikai.html": ["edu", "kaisou", "kenshu"],
+    "tou-chikara.html": ["shikou", "lsp", "dialogue"],
+    "gakko-kyoiku-hikaku.html": ["df", "pta", "dialogue"],
+    "democracy-towa.html": ["dialogue", "od", "taiken"],
+}
+VSTART, VEND = "<!-- ZUKAI-SVC START -->", "<!-- ZUKAI-SVC END -->"
+# 全セレクタを .zsv 配下に閉じ込め、色はリテラル（ページごとに var() の値が違うため）。
+VCSS = """<style>
+.zsv{background:#F6F5F0;color:#14191E;font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",system-ui,sans-serif;line-height:1.7;padding:72px 24px;box-sizing:border-box}
+.zsv *{box-sizing:border-box}
+.zsv .zsv-in{max-width:1008px;margin:0 auto;display:flex;flex-direction:column;align-items:stretch;gap:22px}
+.zsv .zsv-h{margin:0;font-weight:900;font-size:28px;line-height:1.45;word-break:auto-phrase;line-break:strict;text-wrap:balance;hanging-punctuation:allow-end}
+.zsv .zsv-l{margin:0;font-size:17px}
+.zsv .zsv-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.zsv .zsv-c{display:flex;flex-direction:column;align-items:flex-start;gap:10px;background:#FFFFFF;color:#14191E;border-radius:14px;padding:24px;text-decoration:none;border:3px solid transparent}
+.zsv a.zsv-c:hover{border-color:#1B4FA8;color:#14191E}
+.zsv .zsv-k{font-weight:900;font-size:13px;letter-spacing:.1em;color:#1B4FA8}
+.zsv .zsv-t{font-weight:900;font-size:20px;line-height:1.45;word-break:auto-phrase;line-break:strict;text-wrap:balance;hanging-punctuation:allow-end}
+.zsv .zsv-d{font-size:15px;line-height:1.75}
+.zsv .zsv-go{margin-top:auto;display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border-radius:99px;background:#12305E;color:#FFFFFF;font-weight:900;font-size:15px;line-height:1.4}
+.zsv a.zsv-c:hover .zsv-go{background:#1B4FA8}
+@media (max-width:1180px){
+.zsv .zsv-g{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+.zsv{padding:52px 22px}
+.zsv .zsv-h{font-size:23px}
+.zsv .zsv-g{grid-template-columns:minmax(0,1fr);gap:12px}
+}
+</style>"""
+
+
+def services(path: str) -> str:
+    cards = []
+    for key in PAIRS[path]:
+        href, kicker, name, desc = SERVICES[key]
+        cards.append(f'<a class="zsv-c" href="{href}"><span class="zsv-k">{kicker}</span><span class="zsv-t">{name}</span><span class="zsv-d">{desc}</span><span class="zsv-go">くわしく見る</span></a>')
+    return "\n".join([
+        VSTART,
+        '<section class="zsv" aria-label="この図解と相性のよいプログラム">',
+        VCSS,
+        '<div class="zsv-in">',
+        '<h2 class="zsv-h">この図解と相性のよいプログラム</h2>',
+        '<p class="zsv-l">読んだ内容を実際の場で試したい方へ。きづきくみたて工房のプログラムをご案内します。</p>',
+        '<div class="zsv-g">',
+        *cards,
+        "</div>",
+        "</div>",
+        "</section>",
+        VEND,
+    ])
 
 
 ISTART, IEND = "<!-- ZUKAI-INTRO START -->", "<!-- ZUKAI-INTRO END -->"
@@ -150,6 +232,18 @@ def main() -> int:
                 print(f"❌ {path}: 差し込み位置（{anchor}）が見つかりません")
                 return 1
             new = s.replace(anchor, b + "\n\n" + anchor)
+        if path not in PAIRS:
+            print(f"❌ {path}: PAIRS に相性のよいプログラムの指定がありません")
+            return 1
+        missing = [h for h in (SERVICES[k][0] for k in PAIRS[path]) if not (ROOT / h).exists()]
+        if missing:
+            print(f"❌ {path}: 案内先のページがありません: {', '.join(missing)}")
+            return 1
+        vb = services(path)
+        if VSTART in new:
+            new = re.sub(re.escape(VSTART) + r".*?" + re.escape(VEND), lambda _m: vb, new, count=1, flags=re.S)
+        else:
+            new = new.replace(START, vb + "\n\n" + START, 1)
         if ISTART in new:
             ib = intro(i)
             new = re.sub(re.escape(ISTART) + r".*?" + re.escape(IEND), lambda _m: ib, new, count=1, flags=re.S)
