@@ -300,3 +300,24 @@ scoring:
     url: /shintai-chisei.html
     tags: [身体知性 とは, 身体知 とは, 暗黙知 身体, 腑に落ちる 意味, 導管メタファー, 研修 効果 出ない, 研修転移, センスメイキング 腹落ち, 内受容感覚, 伝えたのに伝わらない]
     service_bridge: LEGO® SERIOUS PLAY®・デモクラシーフィットネス・体験型研修
+
+  - id: pisa-2025
+    name: 図解で見る PISA2025の日本と世界
+    type: article
+    url: /pisa-2025.html
+    tags: [PISA2025 日本 順位, PISA 2025 結果, PISA 日本 1位, PISA 読解力 低下, PISA 低得点層, 国際学力調査 日本, PISA とは わかりやすく, PISA AI 利用, 学習到達度調査 2025, PISA 環境リテラシー]
+    service_bridge: デモクラシーフィットネス・PTAのこれから・対話力向上プログラム
+
+  - id: gakushu-shidoyoryo
+    name: 図解で見る 次の学習指導要領で何が変わるのか
+    type: article
+    url: /gakushu-shidoyoryo.html
+    tags: [次期学習指導要領 いつから, 学習指導要領 改訂 2030, 次期学習指導要領 ポイント, 審議まとめ わかりやすく, 調整授業時数制度 とは, 情報・技術科, 学習指導要領 保護者, 学習指導要領 何が変わる, 深い学び 実装, 学習指導要領 余白]
+    service_bridge: デモクラシーフィットネス・対話力向上プログラム・PTAのこれから
+
+  - id: shinriteki-anzensei
+    name: 図解で見る 心理的安全性とは何であって何でないか
+    type: article
+    url: /shinriteki-anzensei.html
+    tags: [心理的安全性 とは, 心理的安全性 ぬるま湯 違い, 心理的安全性 誤解, 心理的安全性 4つのゾーン, 心理的安全性 作り方, 心理的安全性 エドモンドソン, 心理的安全性 4つの不安, 心理的安全性 研修, 心理的安全性 測り方, 心理的安全性 意味]
+    service_bridge: 対話力向上プログラム・デモクラシーフィットネス・Topaasia

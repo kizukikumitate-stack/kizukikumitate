@@ -359,6 +359,21 @@
             "desc": "図解シリーズ9。頭でわかることと身体でわかることの違い、伝達と研修だけでは届かない理由、鍛え方を整理する"
           },
           {
+            "label": "図解10｜PISA2025で見る日本と世界",
+            "href": "pisa-2025.html",
+            "desc": "図解シリーズ10。日本は3分野でOECD加盟国中1位。点数の低下、低得点層、公正性、学習への関与、AIまで整理する"
+          },
+          {
+            "label": "図解11｜次の学習指導要領で何が変わるのか",
+            "href": "gakushu-shidoyoryo.html",
+            "desc": "図解シリーズ11。審議まとめをもとに、3つの方向性、情報の新教科、調整授業時数制度、評価、実施時期を整理する"
+          },
+          {
+            "label": "図解12｜心理的安全性とは何であって何でないか",
+            "href": "shinriteki-anzensei.html",
+            "desc": "図解シリーズ12。定義、病院での発見、6つの「ではない／である」、4つのゾーン、つくり方を整理する"
+          },
+          {
             "label": "おすすめTED集",
             "href": "ted-collection.html",
             "desc": "平和と民主主義とお金の流れを学ぶTEDトーク16本"
@@ -999,6 +1014,18 @@
     },
     {
       "path": "shintai-chisei.html",
+      "variant": "standard"
+    },
+    {
+      "path": "pisa-2025.html",
+      "variant": "standard"
+    },
+    {
+      "path": "gakushu-shidoyoryo.html",
+      "variant": "standard"
+    },
+    {
+      "path": "shinriteki-anzensei.html",
       "variant": "standard"
     }
   ],
