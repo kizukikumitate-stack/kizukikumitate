@@ -292,3 +292,11 @@ scoring:
     url: /democracy-towa.html
     tags: [デモクラシー とは, 民主主義 とは わかりやすく, デモクラシー 語源, 民主主義 多数決 違い, 妥協 本来の意味, 組織 民主的, 職場 意思決定, 合意形成 研修, 心理的安全性 会議, デモクラシーフィットネス]
     service_bridge: デモクラシーフィットネス・対話力向上プログラム
+
+
+  - id: shintai-chisei
+    name: 図解で見る 身体知性とは何か
+    type: article
+    url: /shintai-chisei.html
+    tags: [身体知性 とは, 身体知 とは, 暗黙知 身体, 腑に落ちる 意味, 導管メタファー, 研修 効果 出ない, 研修転移, センスメイキング 腹落ち, 内受容感覚, 伝えたのに伝わらない]
+    service_bridge: LEGO® SERIOUS PLAY®・デモクラシーフィットネス・体験型研修
