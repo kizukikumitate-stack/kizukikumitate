@@ -557,6 +557,39 @@
   }
 
   /* ── FOR WHOM（こんな方へ） ── */
+  /* ── FOUR LAYERS（この2日間をつくる4つの層） ── */
+  .layers-section { background: var(--paper); padding: 6rem 3rem; }
+  .layers-inner { max-width: 1250px; margin: 0 auto; }
+  .layers-lead { font-size: 1.05rem; line-height: 2; color: var(--text-secondary); max-width: 780px; margin-bottom: 3rem; }
+  .layers-stack { display: flex; flex-direction: column; align-items: stretch; gap: 0.9rem; }
+  .layer-row { display: grid; grid-template-columns: minmax(0, 150px) minmax(0, 1.15fr) minmax(0, 1fr); gap: 2rem; align-items: start; background: #fff; border: 1px solid rgba(26,26,46,0.1); border-left: 6px solid var(--accent); border-radius: 10px; padding: 1.8rem 2rem; }
+  .layer-row.l2 { border-left-color: var(--nordic); }
+  .layer-row.l3 { border-left-color: var(--forest); }
+  .layer-row.l4 { border-left-color: var(--gold); }
+  .layer-tag { display: flex; flex-direction: column; align-items: flex-start; gap: 0.2rem; }
+  .layer-no { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.2em; font-size: 0.85rem; color: var(--accent); }
+  .layer-row.l2 .layer-no { color: var(--nordic); }
+  .layer-row.l3 .layer-no { color: var(--forest); }
+  .layer-row.l4 .layer-no { color: #b07d00; }
+  .layer-name { font-family: 'Noto Serif JP', serif; font-weight: 700; font-size: 1.6rem; line-height: 1.3; color: var(--ink); }
+  .layer-body h3 { font-family: 'Noto Serif JP', serif; font-weight: 700; font-size: 1.15rem; line-height: 1.6; color: var(--ink); margin-bottom: 0.6rem; word-break: keep-all; overflow-wrap: break-word; }
+  .layer-body p { font-size: 0.95rem; line-height: 1.95; color: var(--slate); }
+  .layer-link { display: inline-block; margin-top: 0.8rem; font-size: 0.88rem; font-weight: 600; color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
+  .layer-voice { background: var(--mist); border-radius: 8px; padding: 1.1rem 1.3rem; font-size: 0.92rem; line-height: 1.9; color: var(--ink); }
+  .layer-voice cite { display: block; margin-top: 0.6rem; font-style: normal; font-size: 0.78rem; color: var(--text-secondary); }
+  .layer-row.base { grid-template-columns: minmax(0, 150px) minmax(0, 1fr); background: var(--ink); border-color: var(--ink); border-left-color: var(--gold); margin-top: 0.6rem; }
+  .layer-row.base .layer-no { color: var(--gold); }
+  .layer-row.base .layer-name, .layer-row.base .layer-body h3 { color: var(--paper); }
+  .layer-row.base .layer-body p { color: rgba(248,246,255,0.82); }
+  .layer-row.base .layer-link { color: var(--gold); }
+  .layers-note { margin-top: 1.6rem; font-size: 0.85rem; line-height: 1.9; color: var(--text-secondary); max-width: 860px; }
+  @media (max-width: 900px) {
+    .layers-section { padding: 4rem 1.5rem; }
+    .layer-row, .layer-row.base { grid-template-columns: minmax(0, 1fr); gap: 1rem; padding: 1.5rem 1.3rem; }
+    .layer-tag { flex-direction: row; align-items: baseline; gap: 0.7rem; }
+    .layer-name { font-size: 1.35rem; }
+  }
+
   .for-whom-section {
     background: var(--mist);
     padding: 6rem 3rem;
@@ -3768,7 +3801,7 @@
 </section>
 
 <!-- ── 10 MUSCLES ── -->
-<section class="muscles-section">
+<section id="muscles" class="muscles-section">
   <div class="muscles-inner">
     <div class="section-label">10 MUSCLES</div>
     <h2 class="section-heading">2日間で鍛える<br>「10の筋肉」</h2>
@@ -3898,8 +3931,64 @@
   </div>
 </section>
 
+<!-- ── FOUR LAYERS ── -->
+<section id="four-layers" class="layers-section">
+  <div class="layers-inner">
+    <div class="section-label">FOUR LAYERS</div>
+    <h2 class="section-heading">この2日間は<br>4つの層でできています。</h2>
+    <p class="layers-lead">2026年8月の合宿のアンケートを読み返すと、参加者が受け取ったものは1つではありませんでした。進行・プログラム・場・時間の4つが重なり、その下に1つの問題意識があります。</p>
+    <div class="layers-stack">
+      <div class="layer-row l1">
+        <div class="layer-tag"><span class="layer-no">LAYER 01</span><span class="layer-name">進行</span></div>
+        <div class="layer-body">
+          <h3>ワークの意図まで言葉にします。</h3>
+          <p>進行は森本康仁が担当します。ワークを体験して終わりにはしません。なぜこの形なのか、言葉の定義は何か、それぞれの現場の問題がどんな構造から生まれているのかまで話します。</p>
+          <a class="layer-link" href="#trainer">トレーナーのプロフィール →</a>
+        </div>
+        <blockquote class="layer-voice">「ただワークを行うだけではなく、ワークの設計背景や意図の共有、言葉の定義のディスカッションがとても良かった。」<cite>2026年8月の合宿 参加者</cite></blockquote>
+      </div>
+      <div class="layer-row l2">
+        <div class="layer-tag"><span class="layer-no">LAYER 02</span><span class="layer-name">プログラム</span></div>
+        <div class="layer-body">
+          <h3>10の筋肉とその背景にある知恵。</h3>
+          <p>デンマークで生まれた10種目のトレーニングをすべて体験します。あわせてワークショップの設計の考え方と、デンマーク社会が育ててきた対話の文化も解説します。</p>
+          <a class="layer-link" href="#muscles">10の筋肉を見る →</a>
+        </div>
+        <blockquote class="layer-voice">「民主主義とは本当は もっと優しい世界なのかもしれないと思いました。」<cite>2026年8月の合宿 参加者</cite></blockquote>
+      </div>
+      <div class="layer-row l3">
+        <div class="layer-tag"><span class="layer-no">LAYER 03</span><span class="layer-name">場</span></div>
+        <div class="layer-body">
+          <h3>焚き火と仕組みづくりの実例。</h3>
+          <p>TAKIVIVAは焚き火を囲んで語り合うための宿泊型ミーティング施設です。運営するきたもっくは地域の資源を循環させる事業で2021年度グッドデザイン金賞を受賞しました。仕組みをつくる実例の中で2日間を過ごします。</p>
+          <a class="layer-link" href="#venue">会場について →</a>
+        </div>
+        <blockquote class="layer-voice">「非日常であったこと／いつもと違う頭の使い方をしたこと」<cite>2026年8月の合宿 参加者</cite></blockquote>
+      </div>
+      <div class="layer-row l4">
+        <div class="layer-tag"><span class="layer-no">LAYER 04</span><span class="layer-name">時間</span></div>
+        <div class="layer-body">
+          <h3>振り返りに時間をかけられます。</h3>
+          <p>2時間の体験会では「時間が短く感じました」という声をいただいてきました。合宿ではワークのあとに振り返りの時間を取り、気づいたことを言葉にするところまで進めます。</p>
+          <a class="layer-link" href="#why-camp">なぜ合宿なのか →</a>
+        </div>
+        <blockquote class="layer-voice">「振り返りの時間があり、自由な発言が許されるディスカッションで、これまでに体験したことのないような鋭く深い考察の時間を得て、その時間に対し非常に満足しました。」<cite>2026年8月の合宿 参加者</cite></blockquote>
+      </div>
+      <div class="layer-row base">
+        <div class="layer-tag"><span class="layer-no">FOUNDATION</span><span class="layer-name">土台</span></div>
+        <div class="layer-body">
+          <h3>対話が難しいのは個人のせいではありません。</h3>
+          <p>意見の違いを扱う方法を学校で学ぶ機会はほとんどなく、社会にもその仕組みがありません。できなくて当たり前の状態から、どう変えていけるかを考える2日間です。</p>
+          <a class="layer-link" href="./minshushugi-kyoiku-rekishi.html">図解で見る 日本の民主主義教育の歴史 →</a>
+        </div>
+      </div>
+    </div>
+    <p class="layers-note">声は2026年8月の合宿アンケート（回答4名）の自由記述から、匿名で掲載しています。回答は参加者の一部です。どんな方が集まるかは回によって変わります。</p>
+  </div>
+</section>
+
 <!-- ── WHY RETREAT ── -->
-<section class="why-camp-section">
+<section id="why-camp" class="why-camp-section">
   <div class="why-camp-inner">
     <div class="section-label">WHY RETREAT</div>
     <h2 class="section-heading">なぜ、合宿なのか。</h2>
@@ -4100,7 +4189,7 @@
 </section>
 
 <!-- ── VENUE TAKIVIVA ── -->
-<section class="venue-section">
+<section id="venue" class="venue-section">
   <div class="venue-inner">
     <div class="section-label">VENUE</div>
     <h2 class="section-heading">会場：TAKIVIVA<br>— 北軽井沢の森にある、対話のための施設。</h2>
@@ -4167,7 +4256,7 @@
 </section>
 
 <!-- ── SPEAKER ── -->
-<section style="padding: 6rem 3rem; background: var(--paper);">
+<section id="trainer" style="padding: 6rem 3rem; background: var(--paper);">
   <div class="speaker-section">
     <div>
       <div class="section-label">TRAINER</div>
