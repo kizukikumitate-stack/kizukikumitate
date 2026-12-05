@@ -3195,6 +3195,24 @@
   }
 
   /* ── SEASONS ── */
+  /* ── QUICK SUMMARY（3分でわかる要約） ── */
+  .quick-section { background: var(--mist); padding: 4rem 3rem; }
+  .quick-inner { max-width: 1250px; margin: 0 auto; }
+  .quick-title { font-family: 'Noto Serif JP', serif; font-weight: 700; font-size: clamp(1.3rem, 2.6vw, 1.9rem); line-height: 1.5; color: var(--ink); margin-bottom: 1.8rem; word-break: keep-all; overflow-wrap: break-word; }
+  .quick-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; }
+  .quick-item { background: #fff; border-top: 4px solid var(--accent); border-radius: 8px; padding: 1.3rem 1.2rem; }
+  .quick-k { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.5rem; }
+  .quick-v { font-size: 0.92rem; line-height: 1.85; color: var(--ink); word-break: normal; line-break: strict; text-wrap: pretty; }
+  .quick-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; margin-top: 1.8rem; }
+  .quick-cta { display: inline-block; background: var(--accent); color: #fff; padding: 0.95rem 1.9rem; font-weight: 700; text-decoration: none; letter-spacing: 0.05em; }
+  .quick-cta:hover { background: #c94c1c; }
+  .quick-sub { font-size: 0.9rem; font-weight: 600; color: var(--nordic); text-decoration: none; border-bottom: 1px solid currentColor; }
+  .quick-micro { flex-basis: 100%; font-size: 0.85rem; line-height: 1.8; color: var(--text-secondary); }
+  .register-micro { max-width: 720px; margin: 0 auto 2rem; font-size: 0.95rem; line-height: 1.9; font-weight: 600; }
+  @media (max-width: 1024px) { .quick-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 768px) { .quick-section { padding: 3rem 1.2rem; } }
+  @media (max-width: 540px) { .quick-grid { grid-template-columns: minmax(0, 1fr); } }
+
   .seasons-section { background: var(--paper); padding: 6rem 3rem; }
   .seasons-inner { max-width: 1100px; margin: 0 auto; }
   .seasons-lead { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.9; max-width: 720px; margin-bottom: 2.5rem; }
@@ -3707,6 +3725,40 @@
 </section>
 
 
+<!-- ── QUICK SUMMARY ── -->
+<section id="summary" class="quick-section">
+  <div class="quick-inner">
+    <h2 class="quick-title">3分でわかる、この合宿。</h2>
+    <div class="quick-grid">
+      <div class="quick-item">
+        <div class="quick-k">こんな方に</div>
+        <p class="quick-v">職場・地域・家庭で、話し合いがうまく進まないと感じている方。初めての方も、受講してもやもやが残った方も歓迎します。</p>
+      </div>
+      <div class="quick-item">
+        <div class="quick-k">すること</div>
+        <p class="quick-v">対話に必要な「10の筋肉」を2日間ですべて体験します。ワークの意図と背景まで解説します。</p>
+      </div>
+      <div class="quick-item">
+        <div class="quick-k">日程と会場</div>
+        <p class="quick-v">2027年の<span class="jp-nowrap">冬 1/9–10、</span><span class="jp-nowrap">春 5/8–9、</span><span class="jp-nowrap">夏 8/21–22、</span><span class="jp-nowrap">秋 11/6–7。</span>土日の1泊2日、北軽井沢のTAKIVIVAです。</p>
+      </div>
+      <div class="quick-item">
+        <div class="quick-k">費用の目安</div>
+        <p class="quick-v">宿泊・食事込みで1名 約¥59,200〜¥77,900。2人以上・早割・学生の割引と、日帰りの料金があります。</p>
+      </div>
+      <div class="quick-item">
+        <div class="quick-k">お申込み</div>
+        <p class="quick-v">フォームの入力は約1分です。お支払いは確認メールのあとで、申込時には発生しません。</p>
+      </div>
+    </div>
+    <div class="quick-actions">
+      <a href="#register" class="quick-cta" data-cta="summary">お申込みに進む →</a>
+      <a href="./democracy-fitness.html" class="quick-sub" data-cta="summary-taikenkai">まず2時間の体験会から試す →</a>
+      <p class="quick-micro">キャンセルの扱いは<a href="#cancel" style="color: inherit;">参加費の欄</a>に書いています。</p>
+    </div>
+  </div>
+</section>
+
 <!-- ── SEASONS（2027年の開催日程） ── -->
 <section id="seasons" class="seasons-section">
   <div class="seasons-inner">
@@ -3748,7 +3800,7 @@
       </div>
     </div>
     <p class="seasons-note">参加費はプログラム参加費 ¥24,200〜42,900（税込・人数と早割で変動）＋宿泊費 ¥35,000（TAKIVIVAへ）です。お申込みは各回のボタンから（回ごとに別のフォームです）。送信後、確認メールと、数日以内にお振込先のご案内をお送りします。</p>
-    <a href="#register" class="seasons-cta">お申込みの流れを見る →</a>
+    <a href="#register" class="seasons-cta" data-cta="seasons">お申込みの流れを見る →</a>
   </div>
 </section>
 
@@ -4451,6 +4503,7 @@
       </div>
     </div>
     <div class="fee-notes">
+      <p id="cancel"><strong>キャンセルについて</strong>：各回の申込締切までは全額返金します。それ以降は開催14日前まで30%、7日前まで50%、前日・当日100%のキャンセル料を予定しています。やむを得ない事情の場合はご相談ください。</p>
       <p><strong>宿泊費について</strong>：1泊・食事込みで1名 ¥35,000。当日、参加者から会場TAKIVIVAへ直接お支払いください（当社は宿泊費の集金を行いません）。</p>
       <p><strong>日帰り・外部宿泊の方</strong>：宿泊費の代わりに、2日間の会場利用料として1名 ¥13,500（宿泊の半額）を会場TAKIVIVAへお支払いいただきます。<strong>お子様</strong>も同様に1名 ¥13,500（半額）です。</p>
       <p><strong>2人・3人以上の割引</strong>：同時にお申込みいただいた場合に適用します。同じ職場の同僚、ご夫婦、ご家族、友人、地域活動の仲間など、組み合わせは自由です。</p>
@@ -4470,6 +4523,7 @@
     回ごとに申込フォームが分かれています。参加したい回のボタンからお申込みください。<br>
     定員に達し次第、受付を締め切ります。お早めにどうぞ。
   </p>
+  <p class="register-micro">フォームの入力は約1分です。お支払いは確認メールのあとで、申込時には発生しません。</p>
 
   <div class="register-deadlines">
     <div class="register-deadline-item">
@@ -4881,7 +4935,7 @@
         対話の力で、組織を、地域を、そして日本社会を少しずつ良くしていく——
         その第一歩を、一緒に踏み出しませんか。
       </p>
-      <a href="#register" class="vision-cta">
+      <a href="#register" class="vision-cta" data-cta="vision">
         合宿に申し込む →
       </a>
       <p class="vision-cta-sub">
@@ -4958,7 +5012,7 @@
     <strong>北軽井沢合宿2027</strong>
     <span id="stickyCtaLine">冬 1/9–10：早割は12/20まで・¥24,200〜＋宿泊¥35,000</span>
   </div>
-  <a href="#register" class="sticky-cta-btn" id="stickyCtaBtn">お申込み →</a>
+  <a href="#register" class="sticky-cta-btn" id="stickyCtaBtn" data-cta="sticky">お申込み →</a>
 </div>
 
 <!-- Lightbox -->
@@ -4975,6 +5029,20 @@
     if (!isOpen) item.classList.add('open');
   }
 
+
+  // 申込導線の計測（GA4）: 申込セクションへのボタンと、回ごとの申込フォームへのボタン
+  document.addEventListener('click', function(e) {
+    if (typeof gtag !== 'function') return;
+    var form = e.target.closest('a.register-season-btn');
+    if (form) {
+      var label = form.closest('.register-deadline-item');
+      var season = label ? (label.querySelector('.register-deadline-label') || {}).textContent : '';
+      gtag('event', 'begin_checkout', { currency: 'JPY', items: [{ item_id: 'camp2027', item_name: '北軽井沢合宿2027', item_variant: season }] });
+      return;
+    }
+    var cta = e.target.closest('a[data-cta]');
+    if (cta) gtag('event', 'select_item', { item_list_name: 'camp2027_cta', items: [{ item_id: 'camp2027', item_name: cta.getAttribute('data-cta') }] });
+  });
 
   // 早割締切の自動切替（data-early="YYYY-MM-DD" の要素を、締切翌日0:00 JST以降「早割は終了しました」に置き換える）
   (function() {
