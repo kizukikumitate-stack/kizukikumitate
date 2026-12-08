@@ -110,6 +110,7 @@ body{margin:0;background:#EAF6FD;padding-top:var(--navh);-webkit-font-smoothing:
 }
 .zk .stat{display:flex;flex-direction:column;gap:10px;align-items:stretch}
 .zk .stat .n{font-size:56px;font-weight:900;line-height:1.1;color:#0062B2}
+.zk .stat .n{font-variant-numeric:tabular-nums}
 .zk .cap{font-size:14px;color:#4A5562}
 .zk .rk,.zk .tl{display:flex;flex-direction:column;align-items:stretch}
 .zk .rr{display:grid;grid-template-columns:2em minmax(0,1fr) auto;gap:8px;padding:12px 8px;border-bottom:1px solid #BFD6E6;font-size:17px;align-items:center}
@@ -890,6 +891,52 @@ document.addEventListener('click', function (e) {
     navigator.clipboard.writeText(url).then(done, function () {});
   }
 });
+</script>
+<script>
+/* 数字のカウントアップ：.stat .n が画面に入ったら 0 から本来の値まで動かす（1回だけ） */
+(function () {
+  var els = document.querySelectorAll('.zk .stat .n');
+  if (!els.length || !('IntersectionObserver' in window)) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var re = /^([^0-9]*)([0-9][0-9,]*(?:\.[0-9]+)?)(.*)$/;
+  var items = [];
+  els.forEach(function (el) {
+    var full = el.textContent.trim();
+    var m = re.exec(full);
+    if (!m) return;
+    var num = m[2].replace(/,/g, '');
+    var dec = (num.split('.')[1] || '').length;
+    var it = { el: el, full: full, pre: m[1], suf: m[3], to: parseFloat(num), dec: dec, comma: m[2].indexOf(',') >= 0 };
+    el.setAttribute('aria-label', full);
+    el.textContent = it.pre + fmt(0, it) + it.suf;
+    items.push(it);
+  });
+  function fmt(v, it) {
+    var t = v.toFixed(it.dec);
+    if (it.comma) { var a = t.split('.'); a[0] = a[0].replace(/\B(?=(\d{3})+(?!\d))/g, ','); t = a.join('.'); }
+    return t;
+  }
+  function run(it, delay) {
+    var dur = 1300, start = null;
+    function step(ts) {
+      if (start === null) start = ts + delay;
+      var k = Math.min(Math.max((ts - start) / dur, 0), 1);
+      var e = 1 - Math.pow(1 - k, 3);
+      if (k < 1) { it.el.textContent = it.pre + fmt(it.to * e, it) + it.suf; requestAnimationFrame(step); }
+      else { it.el.textContent = it.full; }
+    }
+    requestAnimationFrame(step);
+  }
+  var io = new IntersectionObserver(function (entries) {
+    var n = 0;
+    entries.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      io.unobserve(en.target);
+      for (var i = 0; i < items.length; i++) if (items[i].el === en.target) { run(items[i], 160 * n++); break; }
+    });
+  }, { threshold: 0.6 });
+  items.forEach(function (it) { io.observe(it.el); });
+})();
 </script>
 <!-- SHELF START -->
 <style>
