@@ -374,6 +374,11 @@
             "desc": "図解シリーズ12。定義、病院での発見、6つの「ではない／である」、4つのゾーン、つくり方を整理する"
           },
           {
+            "label": "図解13｜人への投資を恐れなくするには",
+            "href": "hito-eno-toshi.html",
+            "desc": "図解シリーズ13。投資の5つの段階、今の形になった経緯、恐れが回す悪循環、4つの原理、社内外の施策を整理する"
+          },
+          {
             "label": "おすすめTED集",
             "href": "ted-collection.html",
             "desc": "平和と民主主義とお金の流れを学ぶTEDトーク16本"
@@ -1026,6 +1031,10 @@
     },
     {
       "path": "shinriteki-anzensei.html",
+      "variant": "standard"
+    },
+    {
+      "path": "hito-eno-toshi.html",
       "variant": "standard"
     }
   ],

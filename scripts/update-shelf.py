@@ -87,6 +87,7 @@ LATE_REVEAL = {
     "pisa-2025.html": "図解シリーズ10（縦に長い読み物）。同上の理由で読み終わりで出す",
     "gakushu-shidoyoryo.html": "図解シリーズ11（縦に長い読み物）。同上の理由で読み終わりで出す",
     "shinriteki-anzensei.html": "図解シリーズ12（縦に長い読み物）。同上の理由で読み終わりで出す",
+    "hito-eno-toshi.html": "図解シリーズ13（縦に長い読み物）。同上の理由で読み終わりで出す",
 }
 
 EXCLUDE = {
