@@ -39,6 +39,7 @@ SERIES = [
     ("pisa-2025.html", "PISA2025で見る日本と世界", "3分野でOECD加盟国中1位の一方、点数の低下と低得点層の増加、学習への関与の低さを図で整理します。"),
     ("gakushu-shidoyoryo.html", "次の学習指導要領で何が変わるのか", "審議まとめをもとに、3つの方向性、情報の新しい教科、調整授業時数制度、評価の変わり方を図で整理します。"),
     ("shinriteki-anzensei.html", "心理的安全性とは何であって何でないか", "定義、6つの「ではない／である」、4つのゾーン、つくり方と注意点を図で整理します。"),
+    ("hito-eno-toshi.html", "人への投資を恐れなくするには", "投資をためらう理由、今の形になった経緯、恐れが回す悪循環、4つの原理と社内外の施策を図で整理します。"),
 ]
 START, END = "<!-- ZUKAI-SERIES START -->", "<!-- ZUKAI-SERIES END -->"
 # 色はリテラル。ページごとに var() の値が違うため（シリーズ1は独自パレット）。
@@ -101,6 +102,7 @@ PAIRS = {
     "pisa-2025.html": ["df", "pta", "dialogue"],
     "gakushu-shidoyoryo.html": ["df", "dialogue", "pta"],
     "shinriteki-anzensei.html": ["dialogue", "df", "topaasia"],
+    "hito-eno-toshi.html": ["dialogue", "kenshu", "df"],
 }
 VSTART, VEND = "<!-- ZUKAI-SVC START -->", "<!-- ZUKAI-SVC END -->"
 # 全セレクタを .zsv 配下に閉じ込め、色はリテラル（ページごとに var() の値が違うため）。

@@ -1613,6 +1613,21 @@
         "taiwa-towa",
         "dialogue-program"
       ]
+    },
+    {
+      "id": "hito-eno-toshi",
+      "path": "hito-eno-toshi.html",
+      "title": "図解で見る 人への投資を恐れなくするには",
+      "tag": "世界の知恵",
+      "desc": "「育てても辞める」とどう向き合うか。投資をためらう理由と外し方を図で整理します。",
+      "theme": "paper",
+      "category": "chie",
+      "added": "2026-12-15",
+      "band": true,
+      "next": [
+        "shain-kyoiku-kikai",
+        "dialogue-program"
+      ]
     }
   ]
 }
