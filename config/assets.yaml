@@ -223,6 +223,27 @@ scoring:
     tags: [体験型研修, 体験型 研修 おすすめ, ユニーク 研修, 面白い 研修, 参加型研修, レゴ 研修, ゲーム 研修, アクティブラーニング 研修]
     service_bridge: 体験型研修
 
+  - id: gengoka-no-tsugi
+    name: 「言語化」の次は対話です（デモクラシーフィットネス紹介）
+    type: service
+    url: /gengoka-no-tsugi.html
+    tags: [言語化, 言語化 できない, 言語化 苦手, 言語化 トレーニング, 会議 発言できない, 静かな退職 対策, 対話 トレーニング]
+    service_bridge: デモクラシーフィットネス体験会
+
+  - id: gengokaryoku-bunkai
+    name: 「言語化力」を分解する（8つの動きとデモクラ筋）
+    type: service
+    url: /gengokaryoku-bunkai.html
+    tags: [言語化力, 言語化力 とは, 言語化力 鍛える, 言語化力 高める, 言語化 伝わらない, 言語化 要素]
+    service_bridge: デモクラシーフィットネス体験会
+
+  - id: smart-shrink-kenshu
+    name: スマートシュリンクを上手に導く合意形成ワークショップ（自治体職員向け）
+    type: training
+    url: /smart-shrink-kenshu.html
+    tags: [スマートシュリンク, 賢く縮む, 自治体 研修 合意形成, 住民 合意形成, 公共施設 統廃合 合意形成, 人口減少 自治体 研修, 自治体職員 研修 ファシリテーション]
+    service_bridge: スマートシュリンク研修
+
   - id: shikouryoku-series
     name: 思考力強化シリーズ（全6回・年間プログラム）
     type: training
