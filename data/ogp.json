@@ -825,6 +825,36 @@
       "sub": "聞くだけで終わらない研修を、3つの体験型プログラムから。"
     },
     {
+      "page": "gengoka-no-tsugi.html",
+      "img": "gengoka-no-tsugi-ogp.png",
+      "template": "standard",
+      "theme": "paper",
+      "acc": "#1B6FA8",
+      "eyebrow": "デモクラシーフィットネス",
+      "title": "「言語化」の次は<br>対話です",
+      "sub": "言う力も聞く力も折り合う力も、筋肉のように鍛えられます。"
+    },
+    {
+      "page": "gengokaryoku-bunkai.html",
+      "img": "gengokaryoku-bunkai-ogp.png",
+      "template": "standard",
+      "theme": "paper",
+      "acc": "#1B6FA8",
+      "eyebrow": "デモクラシーフィットネス",
+      "title": "「言語化力」を分解すると<br>半分以上は対話でした",
+      "sub": "8つの動きに分けて、どこでつまずきどこを鍛えられるのかを見ていきます。"
+    },
+    {
+      "page": "smart-shrink-kenshu.html",
+      "img": "smart-shrink-kenshu-ogp.png",
+      "template": "standard",
+      "theme": "paper",
+      "acc": "#1F7A5C",
+      "eyebrow": "ソリューション ／ 自治体職員の方へ",
+      "title": "スマートシュリンクを上手に導く<br>合意形成ワークショップ",
+      "sub": "何を残し、何をたたみ、何を育てるのか。住民や関係者と一緒に決める力を養います。"
+    },
+    {
       "page": "shikouryoku-series.html",
       "img": "shikouryoku-series-ogp.png",
       "template": "standard",

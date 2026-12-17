@@ -1405,6 +1405,51 @@
       ]
     },
     {
+      "id": "gengoka-no-tsugi",
+      "path": "gengoka-no-tsugi.html",
+      "title": "「言語化」の次は対話です",
+      "tag": "Democracy Fitness",
+      "desc": "言葉にできても場で言えなければ届かない。言う力・聞く力・折り合う力を筋肉のように鍛える。",
+      "theme": "white",
+      "category": "solution",
+      "added": "2026-12-18",
+      "band": true,
+      "next": [
+        "gengokaryoku-bunkai",
+        "democracy-fitness"
+      ]
+    },
+    {
+      "id": "gengokaryoku-bunkai",
+      "path": "gengokaryoku-bunkai.html",
+      "title": "「言語化力」を分解する",
+      "tag": "Democracy Fitness",
+      "desc": "言語化力を8つの動きに分けると、半分以上は人との対話でした。",
+      "theme": "white",
+      "category": "solution",
+      "added": "2026-12-18",
+      "band": true,
+      "next": [
+        "gengoka-no-tsugi",
+        "democracy-fitness"
+      ]
+    },
+    {
+      "id": "smart-shrink-kenshu",
+      "path": "smart-shrink-kenshu.html",
+      "title": "スマートシュリンクの合意形成ワークショップ",
+      "tag": "ソリューション",
+      "desc": "何を残し、何をたたみ、何を育てるのか。住民や関係者と一緒に決めていく力を養う自治体職員向け研修。",
+      "theme": "white",
+      "category": "solution",
+      "added": "2026-12-18",
+      "band": true,
+      "next": [
+        "kenshu",
+        "taikengata-kenshu"
+      ]
+    },
+    {
       "id": "shikouryoku-series",
       "path": "shikouryoku-series.html",
       "title": "思考力強化シリーズ（全6回）",
