@@ -1857,6 +1857,11 @@
     .tc-kom p, .tc-facts p, .tc-lead, .tc-note, .hero-tagline .tc-sub { line-break: strict; hanging-punctuation: allow-end; }
   }
 
+  /* ===== 書体の試行：トップ全体をヒラギノ角ゴシックに統一（2026-12-20）。
+     ヒラギノはApple製品にだけ入っている書体。Windows・Androidでは後ろに並べた書体で表示される。
+     元に戻すときはこのブロックを消すだけでよい。ロゴ文字（ナビ・フッター）は全ページ共通のため明朝のまま ===== */
+  body, body *:not(.nav-logo-text):not(.footer-logo) { font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'ヒラギノ角ゴ ProN W3', 'Yu Gothic', 'Meiryo', sans-serif !important; }
+
   /* ===== グローバルナビ折返し対策: 収まらない幅でハンバーガーに切替（右切れ防止・必ず style 終端直前） ===== */
   @media (min-width: 1481px) {
     nav { padding-left: 1.25rem; padding-right: 1.25rem; }
