@@ -1789,6 +1789,74 @@
   }
 
 
+
+  /* ===== トップ：相談の入口（最初の画面・実績・困りごとから探す） ===== */
+  .hero-tagline { flex-direction: column; align-items: stretch; gap: 0.9rem; }
+  .hero-tagline .tc-head { display: flex; flex-wrap: wrap; justify-content: center; column-gap: 0.6em; word-break: keep-all; overflow-wrap: break-word; }
+  .hero-tagline .tc-head span { display: inline-block; }
+  .hero-tagline .tc-sub { font-family: 'Zen Kaku Gothic New','Noto Sans JP',sans-serif; font-size: clamp(0.92rem, 1.25vw, 1.08rem); font-weight: 500; color: var(--mid-gray); line-height: 1.9; letter-spacing: 0.03em; max-width: 54rem; margin: 0 auto; text-align: center; text-wrap: pretty; word-break: keep-all; overflow-wrap: break-word; }
+  .hero-title { margin-bottom: 1.4rem; }
+  .tc-lead { font-family: 'Zen Kaku Gothic New','Noto Sans JP',sans-serif; font-size: clamp(0.98rem, 1.3vw, 1.12rem); font-weight: 500; color: #fff; line-height: 1.9; letter-spacing: 0.03em; margin-bottom: 1.6rem; max-width: 34rem; text-wrap: balance; }
+  .tc-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; }
+  .tc-btn { display: inline-block; font-family: 'Zen Kaku Gothic New','Noto Sans JP',sans-serif; font-size: 1rem; font-weight: 700; letter-spacing: 0.04em; line-height: 1.5; color: #14335c; background: var(--yellow); text-decoration: none; border-radius: 6px; padding: 0.95rem 1.7rem; box-shadow: 0 4px 14px rgba(0,0,0,0.18); transition: transform 0.2s, background 0.2s; }
+  .tc-btn:hover { background: #ffd633; transform: translateY(-2px); }
+  .tc-btn:focus-visible, .tc-link:focus-visible, .tc-kom-card:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+  .tc-link { font-family: 'Zen Kaku Gothic New','Noto Sans JP',sans-serif; font-size: 0.92rem; font-weight: 500; letter-spacing: 0.04em; color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.65); padding-bottom: 2px; }
+  .tc-link:hover { color: var(--yellow); border-color: var(--yellow); }
+  .tc-note { font-family: 'Zen Kaku Gothic New','Noto Sans JP',sans-serif; font-size: 0.82rem; color: rgba(255,255,255,0.88); line-height: 1.8; margin-top: 1.1rem; }
+
+  .tc-facts { background: #fff; border-bottom: 1px solid var(--light-border); padding: 2.6rem 2rem 2.4rem; }
+  .tc-facts-in { max-width: 62rem; margin: 0 auto; }
+  .tc-facts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem 2.4rem; }
+  .tc-fact .n { font-family: 'Shippori Mincho', serif; font-size: clamp(2rem, 3.4vw, 2.9rem); font-weight: 800; color: var(--blue); line-height: 1.2; letter-spacing: 0.01em; }
+  .tc-fact .n small { font-size: 0.42em; font-weight: 700; margin-left: 0.25em; letter-spacing: 0.04em; }
+  .tc-fact .d { font-family: 'Zen Kaku Gothic New','Noto Sans JP',sans-serif; font-size: 0.86rem; color: var(--mid-gray); line-height: 1.8; margin-top: 0.4rem; }
+  .tc-facts-who { font-family: 'Zen Kaku Gothic New','Noto Sans JP',sans-serif; font-size: 0.95rem; font-weight: 500; color: var(--charcoal); line-height: 1.9; margin-top: 1.7rem; padding-top: 1.3rem; border-top: 1px dashed var(--light-border); }
+
+  .tc-kom { background: var(--blue-light); padding: 5rem 2rem 5.2rem; margin-top: 2.4rem; }
+  .tc-kom-in { max-width: 66rem; margin: 0 auto; }
+  .tc-kom-eyebrow { font-family: 'Jost', sans-serif; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; color: var(--blue); margin-bottom: 0.9rem; }
+  .tc-kom h2 { font-family: 'Shippori Mincho', serif; font-size: clamp(1.5rem, 2.8vw, 2.2rem); font-weight: 800; color: var(--charcoal); line-height: 1.5; letter-spacing: 0.03em; margin-bottom: 0.9rem; }
+  .tc-kom-intro { font-family: 'Zen Kaku Gothic New','Noto Sans JP',sans-serif; font-size: 0.98rem; color: var(--mid-gray); line-height: 1.9; max-width: 44rem; margin-bottom: 2.2rem; }
+  .tc-kom-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
+  .tc-kom-card { display: flex; flex-direction: column; align-items: stretch; gap: 0.8rem; background: #fff; border: 1px solid #d3e0f2; border-radius: 10px; padding: 1.5rem 1.4rem 1.3rem; text-decoration: none; box-shadow: 0 2px 10px rgba(26,95,173,0.06); transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; }
+  .tc-kom-card:hover { transform: translateY(-3px); box-shadow: 0 12px 26px rgba(26,95,173,0.14); border-color: var(--blue); }
+  .tc-kom-q { font-family: 'Shippori Mincho', serif; font-size: 1.08rem; font-weight: 700; color: #26215C; line-height: 1.7; letter-spacing: 0.02em; text-wrap: pretty; }
+  .tc-kom-a { font-family: 'Zen Kaku Gothic New','Noto Sans JP',sans-serif; font-size: 0.88rem; color: var(--mid-gray); line-height: 1.85; }
+  .tc-kom-go { margin-top: auto; padding-top: 0.5rem; font-family: 'Zen Kaku Gothic New','Noto Sans JP',sans-serif; font-size: 0.86rem; font-weight: 700; color: var(--blue); letter-spacing: 0.03em; }
+  .tc-kom-more { margin-top: 2.4rem; background: #fff; border-left: 4px solid var(--blue); border-radius: 8px; padding: 1.6rem 1.8rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.2rem 2rem; }
+  .tc-kom-more-t { flex: 1 1 22rem; min-width: 0; }
+  .tc-kom-more-t b { display: block; font-family: 'Shippori Mincho', serif; font-size: 1.05rem; font-weight: 700; color: var(--charcoal); line-height: 1.7; margin-bottom: 0.3rem; }
+  .tc-kom-more-t span { font-family: 'Zen Kaku Gothic New','Noto Sans JP',sans-serif; font-size: 0.88rem; color: var(--mid-gray); line-height: 1.85; }
+  .tc-kom-more .tc-btn { background: var(--blue); color: #fff; box-shadow: none; }
+  .tc-kom-more .tc-btn:hover { background: #154d8f; }
+
+  @media (max-width: 900px) {
+    .tc-kom-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 768px) {
+    .hero-tagline .tc-head { font-size: 1.35rem; }
+    .hero-tagline .tc-sub { font-size: 0.9rem; text-align: left; }
+    .hero-left { padding-top: 4.2rem; }
+    .tc-lead { font-size: 0.98rem; text-wrap: wrap; max-width: none; }
+    .tc-btn { display: block; text-align: center; width: 100%; padding: 1rem 1rem; }
+    .tc-cta { gap: 1rem; }
+    .tc-facts { padding: 2rem 1.5rem; }
+    .tc-facts-grid { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
+    .tc-fact { display: grid; grid-template-columns: 8.4rem minmax(0, 1fr); align-items: center; gap: 0.8rem; }
+    .tc-fact .n { font-size: 1.7rem; }
+    .tc-fact .d { margin-top: 0; }
+    .tc-kom { padding: 3.2rem 1.5rem 3.4rem; }
+    .tc-kom-more { padding: 1.4rem 1.2rem; }
+  }
+  @media (max-width: 540px) {
+    .hero-tagline .tc-head { font-size: 1.2rem; }
+    .hero-left { padding-top: 4rem; }
+    .tc-kom { padding: 2.8rem 1rem 3rem; }
+    .tc-kom-grid { grid-template-columns: minmax(0, 1fr); }
+    .tc-kom p, .tc-facts p, .tc-lead, .tc-note, .hero-tagline .tc-sub { line-break: strict; hanging-punctuation: allow-end; }
+  }
+
   /* ===== グローバルナビ折返し対策: 収まらない幅でハンバーガーに切替（右切れ防止・必ず style 終端直前） ===== */
   @media (min-width: 1481px) {
     nav { padding-left: 1.25rem; padding-right: 1.25rem; }
@@ -2003,6 +2071,7 @@
     <li class="nav-dropdown">
       <button class="nav-dropdown-toggle" type="button">コンタクト <span class="nav-caret">▾</span></button>
       <div class="nav-dropdown-menu">
+        <a href="./kenshu.html#contact" title="対象者・時期・解決したいことをうかがう、相談フォームへ">研修のご相談（初回30分無料）</a>
         <a href="mailto:y.morimoto@kizukikumitate.com">お問い合わせ</a>
         <a href="https://note.com/kizukikumitate" target="_blank" rel="noopener">note（ブログ）</a>
         <a href="https://www.facebook.com/yasuhito.morimoto/?locale=ja_JP" target="_blank" rel="noopener">Facebook</a>
@@ -2159,6 +2228,7 @@
   <div class="mobile-acc">
     <button class="mobile-acc-toggle" type="button">コンタクト <span class="mobile-acc-caret">▾</span></button>
     <div class="mobile-acc-panel">
+      <a href="./kenshu.html#contact" title="対象者・時期・解決したいことをうかがう、相談フォームへ">研修のご相談（初回30分無料）</a>
       <a href="mailto:y.morimoto@kizukikumitate.com">お問い合わせ</a>
       <a href="https://note.com/kizukikumitate" target="_blank" rel="noopener">note（ブログ）</a>
       <a href="https://www.facebook.com/yasuhito.morimoto/?locale=ja_JP" target="_blank" rel="noopener">Facebook</a>
@@ -2172,7 +2242,8 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-tagline">
-    <p>日本と世界の先進的な学び・教育実践を求める人へ</p>
+    <p class="tc-head"><span>会議で本音が出ない。</span><span>研修が職場に根づかない。</span></p>
+    <p class="tc-sub">そんな組織の対話と学びのご相談を、最初の聞き取りから当日の進行まで森本康仁が担当します。</p>
   </div>
   <div class="hero-left">
     <a href="#about" class="hero-about-link">About ↓</a>
@@ -2181,6 +2252,12 @@
       きづき<br>
       くみたて<em>.</em>
     </h1>
+    <p class="tc-lead">定番の研修から、課題がまだ整理できていない難しい案件まで。</p>
+    <div class="tc-cta">
+      <a href="kenshu.html#contact" class="tc-btn" data-consult="hero">まずは30分、無料で相談する</a>
+      <a href="kenshu.html" class="tc-link" data-consult-sub="hero">研修一覧を見る　→</a>
+    </div>
+    <p class="tc-note">予算や実施時期が決まる前でも、ご相談いただけます。</p>
   </div>
   <div class="hero-right">
     <div class="hero-bg-pattern"></div>
@@ -2196,10 +2273,17 @@
   <div class="hero-scroll-hint">Scroll</div>
 </section>
 
-<!-- 法人向けの入口：研修一覧へ -->
-<div style="text-align:center;padding:1.6rem 1rem 0;">
-  <a href="kenshu.html" style="display:inline-block;font-family:'Zen Kaku Gothic New','Noto Sans JP',sans-serif;font-size:0.95rem;font-weight:700;letter-spacing:0.04em;color:#fff;background:#3C3489;text-decoration:none;border-radius:6px;padding:0.85rem 1.6rem;line-height:1.6;">研修をお探しの企業の方へ　→　研修一覧を見る</a>
-</div>
+<!-- 実績と担当者（出典は kenshu.html の実績欄。数字を変えるときは両方直す） -->
+<section class="tc-facts" aria-label="実績と担当者">
+  <div class="tc-facts-in">
+    <div class="tc-facts-grid">
+      <div class="tc-fact"><p class="n">500<small>回以上</small></p><p class="d">LEGO® SERIOUS PLAY®の登壇回数（企業・スタートアップ・自治体・官公庁など）</p></div>
+      <div class="tc-fact"><p class="n">10,000<small>人以上</small></p><p class="d">LEGO® SERIOUS PLAY®の延べ受講者数</p></div>
+      <div class="tc-fact"><p class="n">9<small>年</small></p><p class="d">公立小学校教員としての経験。学びの設計が仕事の出発点です</p></div>
+    </div>
+    <p class="tc-facts-who">最初にお話をうかがった森本康仁が、設計し、当日も進行します。伝言で意図がずれることがありません。</p>
+  </div>
+</section>
 
 <!-- 工房の全体図への小リンク（roadmap.html のロケット図へ） -->
 <div style="text-align:center;padding:1.6rem 1rem 0.2rem;">
@@ -2213,6 +2297,27 @@
     <span style="display:block;font-size:0.82rem;color:#5c5c68;">体験会・合宿7回、回答53名の声を7つのテーマに整理しました　→</span>
   </a>
 </div>
+
+<!-- 困りごとから探す -->
+<section class="tc-kom" id="komarigoto">
+  <div class="tc-kom-in">
+    <div class="tc-kom-eyebrow">Find by Issue</div>
+    <h2>こんなお悩みはありませんか？</h2>
+    <p class="tc-kom-intro">手法の名前を知らなくても大丈夫です。いまの状況に近いものから、支援の内容をご覧ください。</p>
+    <div class="tc-kom-grid">
+      <a class="tc-kom-card" href="dialogue-program.html" data-kom="会議で本音が出ない"><span class="tc-kom-q">会議では賛成ばかり。終わると反対の声が出る。</span><span class="tc-kom-a">異なる意見を会議の場で扱う練習をします。デモクラシーフィットネスを使った対話力向上研修です。</span><span class="tc-kom-go">対話力向上プログラムを見る　→</span></a>
+      <a class="tc-kom-card" href="kenshu.html" data-kom="研修後に行動が変わらない"><span class="tc-kom-q">研修の満足度は高いのに、現場の行動が変わらない。</span><span class="tc-kom-a">学んだことを試す機会や上司の関わりを確かめ、研修の前後まで設計します。</span><span class="tc-kom-go">研修一覧と進め方を見る　→</span></a>
+      <a class="tc-kom-card" href="kenshu.html#contact" data-kom="理念が判断に使われない" data-consult="komarigoto-rinen"><span class="tc-kom-q">新しい理念をつくったが、日々の判断に使われていない。</span><span class="tc-kom-a">現場で判断に迷った場面を持ち寄り、理念をどう使えるかをチームで考えます。</span><span class="tc-kom-go">この内容で相談する　→</span></a>
+      <a class="tc-kom-card" href="lsp.html" data-kom="部門間で話が進まない"><span class="tc-kom-q">部門ごとの言い分は分かるが、話が前に進まない。</span><span class="tc-kom-a">部門間の前提の違いをLEGO® SERIOUS PLAY®で見えるようにし、優先順位と合意できる範囲を整理します。</span><span class="tc-kom-go">LEGO® SERIOUS PLAY®を見る　→</span></a>
+      <a class="tc-kom-card" href="smart-shrink-kenshu.html" data-kom="住民説明会が繰り返しになる"><span class="tc-kom-q">住民説明会を開いても、同じ議論を繰り返してしまう。</span><span class="tc-kom-a">選択肢や判断基準を決める段階から、自治体と住民が話し合える場を設計します。</span><span class="tc-kom-go">自治体向け合意形成ワークショップを見る　→</span></a>
+      <a class="tc-kom-card" href="taikengata-kenshu.html" data-kom="研修を考える場にしたい"><span class="tc-kom-q">毎年の研修を、参加者が自分で考える場にしたい。</span><span class="tc-kom-a">実際の仕事を題材に、手を動かし考えを伝え合う体験型研修を組み立てます。</span><span class="tc-kom-go">体験型研修を見る　→</span></a>
+    </div>
+    <div class="tc-kom-more">
+      <div class="tc-kom-more-t"><b>どれにも当てはまらなくても、ご相談ください。</b><span>「経営陣と現場で、問題だと思っていることが違う」「一度試した方法ではうまくいかなかった」。そんなときは、これまでの経緯からお聞かせください。</span></div>
+      <a href="kenshu.html#contact" class="tc-btn" data-consult="komarigoto">まずは30分、無料で相談する</a>
+    </div>
+  </div>
+</section>
 
 <!-- ABOUT -->
 <section id="about">
@@ -2831,8 +2936,8 @@
     <p style="font-size:0.88rem; color:var(--mid-gray); line-height:1.8;">組織の根深い課題、対話が機能しない現場、ファシリテーターが機能しなかった経験——<br>そういった難易度の高い現場に繰り返し向き合ってきたことが、きづきくみたての強みです。</p>
   </div>
   <div class="contact-right fade-up">
-    <a href="#" onclick="window.location.href='mai'+'lto:'+'kizukikumitate'+'@'+'gmail.com'; return false;" class="contact-btn primary">メールでお問い合わせ</a>
-    <a href="kenshu.html#contact" class="contact-btn outline">研修のご相談フォーム</a>
+    <a href="#" onclick="window.location.href='mai'+'lto:'+'kizukikumitate'+'@'+'gmail.com'; return false;" class="contact-btn primary" data-consult="contact-mail">メールでお問い合わせ</a>
+    <a href="kenshu.html#contact" class="contact-btn outline" data-consult="contact-section">研修のご相談フォーム</a>
     <a href="https://note.com/kizukikumitate" target="_blank" class="contact-btn outline">noteを見る</a>
   </div>
 </section>
@@ -3050,3 +3155,14 @@ if (hamburger && mobileMenu) {
   <a href="#note-section"><span class="icon">📝</span>Note</a>
   <a href="#contact"><span class="icon">✉️</span>Contact</a>
 </nav>
+<script>
+/* 相談の入口の計測：相談ボタン（consult_click）と困りごとカード（select_item）。
+   委譲リスナーなので、ボタンの位置や個数が変わっても追随する */
+document.addEventListener('click', function (e) {
+  if (typeof gtag !== 'function' || !e.target.closest) return;
+  var k = e.target.closest('a[data-kom]');
+  if (k) gtag('event', 'select_item', { item_list_name: 'top_komarigoto', items: [{ item_name: k.getAttribute('data-kom') }] });
+  var c = e.target.closest('a[data-consult]');
+  if (c) gtag('event', 'consult_click', { location: c.getAttribute('data-consult'), page: location.pathname });
+});
+</script>

@@ -58,7 +58,9 @@ def rel_href(from_path, target):
 
 
 def as_page(target):
-    """'yokai/' → 'yokai/index.html'（active判定・存在チェック用に正規化）"""
+    """'yokai/' → 'yokai/index.html'（active判定・存在チェック用に正規化）。
+    'kenshu.html#contact' のようなページ内アンカーは、ファイル名だけにして確かめる。"""
+    target = target.split("#", 1)[0]
     return target + "index.html" if target.endswith("/") else target
 
 

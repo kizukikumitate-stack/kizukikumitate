@@ -561,6 +561,7 @@
       {
         "label": "コンタクト",
         "children": [
+          { "label": "研修のご相談（初回30分無料）", "href": "kenshu.html#contact", "desc": "対象者・時期・解決したいことをうかがう、相談フォームへ" },
           {
             "label": "お問い合わせ",
             "href": "mailto:y.morimoto@kizukikumitate.com"
