@@ -893,6 +893,16 @@
       "eyebrow": "図解シリーズ",
       "title": "図解で見る<br>日本の民主主義教育の歴史",
       "sub": "学校は民主主義をどう教えてきたか。制度と、変わりにくい土台の二層でたどる。"
+    },
+    {
+      "page": "sekai-manabi-lab/index.html",
+      "img": "sekai-manabi-lab-ogp.png",
+      "template": "standard",
+      "theme": "paper",
+      "acc": "#6C5CE7",
+      "eyebrow": "世界の知恵 ／ 比べるツール",
+      "title": "世界の学び方と<br>働き方研究所",
+      "sub": "41の国と地域を、良い点と代償の両方から見比べる。"
     }
   ]
 }
