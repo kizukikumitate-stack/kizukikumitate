@@ -1673,6 +1673,21 @@
         "shain-kyoiku-kikai",
         "dialogue-program"
       ]
+    },
+    {
+      "id": "sekai-manabi-lab",
+      "path": "sekai-manabi-lab/index.html",
+      "title": "世界の学び方と働き方研究所（JA/EN）",
+      "tag": "世界の知恵",
+      "desc": "41の国と地域の学び方と働き方を、良い点と代償の両方から見比べます。",
+      "theme": "white",
+      "category": "chie",
+      "added": "2026-12-31",
+      "band": false,
+      "next": [
+        "gakko-kyoiku-hikaku",
+        "pisa-2025"
+      ]
     }
   ]
 }
